@@ -4,6 +4,8 @@
 
 umttube, [NewPipe](https://github.com/TeamNewPipe/NewPipe) tabanlı bağımsız bir Android uygulamasıdır. Paket adı `com.umttube.app` olduğu için NewPipe ile birlikte kurulabilir. Güncellemeler bu deponun sürümlerinden elle yüklenir.
 
+iPhone ve iPad sürümü `iosApp` klasöründedir: [özellikler, kurulum ve derleme](/iosApp/README.md).
+
 ## NewPipe upstream documentation
 
 The links and installation instructions below refer to the original NewPipe project.

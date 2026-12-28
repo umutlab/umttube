@@ -51,7 +51,7 @@ nonisolated struct YouTube: Sendable {
     }
 
     private let visitor = Visitor()
-    private let session: URLSession = {
+    let session: URLSession = {
         // Ephemeral and without cookies, so nothing links requests across launches
         let configuration = URLSessionConfiguration.ephemeral
         configuration.httpShouldSetCookies = false

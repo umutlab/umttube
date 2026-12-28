@@ -80,7 +80,9 @@ jobs:
           mkdir Payload
           cp -R build/Build/Products/Release-iphoneos/umttube.app Payload/
           zip -qry umttube-unsigned.ipa Payload
+      # Pull requests can contain foreign code, which must not look like an official build
       - uses: actions/upload-artifact@v7
+        if: github.event_name != 'pull_request'
         with:
           name: umttube-unsigned-ipa
           path: umttube-unsigned.ipa

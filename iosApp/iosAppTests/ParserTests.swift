@@ -99,6 +99,16 @@ struct ParserTests {
         #expect(throws: YouTubeError.self) { try Parser.streamInfo(root, videoID: "another0000") }
     }
 
+    @Test func absurdSizesAreDropped() throws {
+        let format = ["itag": 140, "mimeType": "audio/mp4", "url": "https://a.googlevideo.com/x",
+                      "contentLength": "9223372036854775807"] as [String: Any]
+        let info = try Parser.streamInfo(JSON([
+            "playabilityStatus": ["status": "OK"], "videoDetails": ["videoId": "x"],
+            "streamingData": ["adaptiveFormats": [format]],
+        ]), videoID: "x")
+        #expect(info.formats.count == 1 && info.formats[0].contentLength == nil)
+    }
+
     @Test func mediaHosts() throws {
         #expect(Parser.isMediaHost(try #require(URL(string: "https://rr1---sn-a.googlevideo.com/x"))))
         #expect(!Parser.isMediaHost(try #require(URL(string: "http://rr1---sn-a.googlevideo.com/x"))))

@@ -10,13 +10,20 @@ struct PlaylistView: View {
     @State private var title: String?
     @State private var pager: Pager<Item>?
     @State private var isSaving = false
+    @State private var isLoadingAll = false
+    @State private var isIncomplete = false
 
     private var videos: [Video] { pager?.items.compactMap(\.video) ?? [] }
 
     var body: some View {
         List {
             if let pager {
-                if !pager.items.isEmpty { PlayAllButtons(videos: videos) }
+                if !pager.items.isEmpty {
+                    PlayAllButtons {
+                        await pager.loadAll()
+                        return videos
+                    }
+                }
                 ForEach(pager.items) { item in
                     if let video = item.video {
                         VideoRow(video: video) {
@@ -32,9 +39,14 @@ struct PlaylistView: View {
         .navigationTitle(title ?? playlist.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            Button("Add to playlist", systemImage: "text.badge.plus") { isSaving = true }.disabled(videos.isEmpty)
+            if isLoadingAll {
+                ProgressView()
+            } else {
+                Button("Add to playlist", systemImage: "text.badge.plus") { Task { await save() } }.disabled(videos.isEmpty)
+            }
         }
         .sheet(isPresented: $isSaving) { AddToPlaylistView(videos: videos) }
+        .alert("Playlist could not be loaded completely", isPresented: $isIncomplete) {}
         .onAppear {
             guard pager == nil else { return }
             pager = Pager { token in
@@ -45,24 +57,42 @@ struct PlaylistView: View {
             }
         }
     }
+
+    private func save() async {
+        guard let pager else { return }
+        isLoadingAll = true
+        await pager.loadAll()
+        isLoadingAll = false
+        if pager.hasMore { isIncomplete = true } else { isSaving = true }
+    }
 }
 
 struct PlayAllButtons: View {
-    let videos: [Video]
+    let videos: () async -> [Video]
     @Environment(PlayerController.self) private var player
+    @State private var isLoading = false
 
     var body: some View {
         HStack {
-            Button { player.play(videos) } label: {
+            Button { play { $0 } } label: {
                 Label("Play all", systemImage: "play.fill").frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
-            Button { player.play(videos.shuffled()) } label: {
+            Button { play { $0.shuffled() } } label: {
                 Label("Shuffle", systemImage: "shuffle").frame(maxWidth: .infinity)
             }
             .buttonStyle(.bordered)
         }
+        .disabled(isLoading)
         .listRowSeparator(.hidden)
+    }
+
+    private func play(_ order: @escaping ([Video]) -> [Video]) {
+        isLoading = true
+        Task {
+            player.play(order(await videos()))
+            isLoading = false
+        }
     }
 }
 
@@ -74,7 +104,7 @@ struct LocalPlaylistView: View {
     var body: some View {
         let entries = playlist.sortedEntries
         List {
-            if !entries.isEmpty { PlayAllButtons(videos: entries.map(\.video)) }
+            if !entries.isEmpty { PlayAllButtons { entries.map(\.video) } }
             ForEach(entries) { entry in
                 VideoRow(video: entry.video) {
                     player.play(entries.map(\.video), at: entries.firstIndex(of: entry) ?? 0)

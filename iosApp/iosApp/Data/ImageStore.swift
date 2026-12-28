@@ -27,6 +27,12 @@ nonisolated final class ImageStore: Sendable {
 
     func cached(_ url: URL) -> UIImage? { cache.object(forKey: url as NSURL) }
 
+    /// Thumbnail addresses contain video ids, so they go together with the history.
+    func clear() {
+        cache.removeAllObjects()
+        session.configuration.urlCache?.removeAllCachedResponses()
+    }
+
     @concurrent
     func image(_ url: URL) async -> UIImage? {
         if let image = cached(url) { return image }

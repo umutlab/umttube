@@ -94,7 +94,6 @@ nonisolated struct StreamFormat: Hashable, Sendable {
     let mimeType: String
     let bitrate: Int
     let height: Int?
-    let qualityLabel: String?
     let contentLength: Int64?
     let isDRC: Bool
     let isDefaultAudio: Bool

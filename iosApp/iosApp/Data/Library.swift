@@ -151,7 +151,7 @@ extension ModelContext {
     func recordWatch(_ video: Video) {
         if let entry = history(video.id) {
             entry.watchedAt = .now
-            entry.title = video.title
+            if !video.title.isEmpty { entry.title = video.title }
         } else {
             insert(HistoryEntry(video: video))
         }

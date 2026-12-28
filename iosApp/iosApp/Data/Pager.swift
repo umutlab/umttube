@@ -23,6 +23,18 @@ final class Pager<Element: Identifiable & Sendable> where Element.ID: Sendable {
         if items.isEmpty, hasMore { await loadMore() }
     }
 
+    /// Loads the whole list, for actions which need every item.
+    func loadAll() async {
+        while hasMore, !Task.isCancelled {
+            if isLoading {
+                try? await Task.sleep(for: .milliseconds(100))
+            } else {
+                await loadMore()
+                if error != nil { return }
+            }
+        }
+    }
+
     func loadMore() async {
         guard !isLoading, hasMore else { return }
         isLoading = true
@@ -37,8 +49,9 @@ final class Pager<Element: Identifiable & Sendable> where Element.ID: Sendable {
                 items += new
                 token = page.continuation
                 hasMore = token != nil
-                if !new.isEmpty || !hasMore { break }
+                if !new.isEmpty || !hasMore { return }
             }
+            throw YouTubeError.badResponse
         } catch {
             if !error.isCancellation { self.error = error.localizedDescription }
         }

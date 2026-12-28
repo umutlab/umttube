@@ -206,8 +206,9 @@ nonisolated enum Parser {
             let track = node["audioTrack"]
             return StreamFormat(
                 itag: itag, url: url, mimeType: mimeType, bitrate: node["bitrate"].int ?? 0,
-                height: node["height"].int, qualityLabel: node["qualityLabel"].string,
-                contentLength: node["contentLength"].int.map(Int64.init), isDRC: node["isDrc"].bool,
+                height: node["height"].int,
+                // Sizes are added up and split into ranges later, so absurd ones must not get there
+                contentLength: node["contentLength"].int.flatMap { 1...(1 << 40) ~= $0 ? Int64($0) : nil }, isDRC: node["isDrc"].bool,
                 isDefaultAudio: !track.exists || track["audioIsDefault"].bool
             )
         }

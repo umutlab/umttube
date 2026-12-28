@@ -105,6 +105,7 @@ struct HistoryView: View {
         .confirmationDialog("Clear the whole watch history?", isPresented: $isClearing, titleVisibility: .visible) {
             Button("Clear", role: .destructive) {
                 try? library.delete(model: HistoryEntry.self)
+                ImageStore.shared.clear()
                 try? library.save()
             }
         }

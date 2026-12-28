@@ -172,8 +172,8 @@ struct PagerFooter<Element: Identifiable & Sendable>: View where Element.ID: Sen
             ProgressView()
                 .frame(maxWidth: .infinity)
                 .listRowSeparator(.hidden)
-                // A new id per page, as the row itself stays on screen when a page is short
-                .id(pager.items.count)
+                // A new id per page and list, as the row itself can stay on screen when they change
+                .id([AnyHashable(ObjectIdentifier(pager)), AnyHashable(pager.items.count)])
                 .task { await pager.loadMore() }
         } else if pager.items.isEmpty {
             ContentUnavailableView("Nothing here", systemImage: "tray").listRowSeparator(.hidden)

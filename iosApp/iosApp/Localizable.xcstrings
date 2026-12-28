@@ -281,16 +281,6 @@
         }
       }
     },
-    "Everything is stored on this device only.": {
-      "localizations": {
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Her şey yalnızca bu cihazda saklanır."
-          }
-        }
-      }
-    },
     "Export subscriptions": {
       "localizations": {
         "tr": {
@@ -877,6 +867,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verileriniz değiştirilmedi. Şimdi yapacaklarınız uygulamayı kapatınca kaybolur."
+          }
+        }
+      }
+    },
+    "Playlist could not be loaded completely": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste tamamen yüklenemedi"
+          }
+        }
+      }
+    },
+    "Stored only on this device and in its backups.": {
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yalnızca bu cihazda ve yedeklerinde saklanır."
           }
         }
       }

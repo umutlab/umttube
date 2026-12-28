@@ -14,7 +14,9 @@ final class PlayerController: NSObject {
 
     private(set) var queue: [Video] = []
     private(set) var index = 0
-    private(set) var phase = Phase.idle
+    private(set) var phase = Phase.idle {
+        didSet { if phase != .loading { loadingTime = nil } }
+    }
     private(set) var isPlaying = false
     private(set) var audioOnly = Prefs.bool(Prefs.audioOnly)
     var isExpanded = false
@@ -30,6 +32,10 @@ final class PlayerController: NSObject {
     @ObservationIgnored private var loadTask: Task<Void, Never>?
     @ObservationIgnored private var observations: [NSKeyValueObservation] = []
     @ObservationIgnored private var itemObservation: NSKeyValueObservation?
+    /// Where the video should start, until it has loaded.
+    @ObservationIgnored private var pendingStart: Double?
+    /// Without this, a locked phone may suspend the app between two videos.
+    @ObservationIgnored private var loadingTime: BackgroundTime? { didSet { oldValue?.end() } }
     @ObservationIgnored private var lastRecovery = Date.distantPast
     @ObservationIgnored private var artwork: (videoID: String, image: MPMediaItemArtwork)?
 
@@ -121,6 +127,7 @@ final class PlayerController: NSObject {
 
     func stop() {
         saveProgress()
+        pendingStart = nil
         loadTask?.cancel()
         itemObservation = nil
         player.replaceCurrentItem(with: nil)
@@ -148,6 +155,7 @@ final class PlayerController: NSObject {
     // MARK: Loading
 
     private var position: Double? {
+        if let pendingStart { return pendingStart }
         let seconds = player.currentTime().seconds
         return player.currentItem != nil && seconds.isFinite && seconds > 1 ? seconds : nil
     }
@@ -155,6 +163,7 @@ final class PlayerController: NSObject {
     private func startCurrent() {
         guard let video = current else { return }
         player.replaceCurrentItem(with: nil)
+        pendingStart = nil
         lastRecovery = .distantPast
         let saved = Prefs.bool(Prefs.watchHistory) ? library.history(video.id)?.position : nil
         if Prefs.bool(Prefs.watchHistory) { library.recordWatch(video) }
@@ -164,7 +173,9 @@ final class PlayerController: NSObject {
     private func load(from start: Double?) {
         guard let video = current else { return }
         loadTask?.cancel()
+        pendingStart = start
         phase = .loading
+        loadingTime = BackgroundTime("load video")
         updateNowPlaying()
         updateRemoteCommands()
         loadTask = Task {
@@ -173,7 +184,14 @@ final class PlayerController: NSObject {
                 try Task.checkCancellation()
                 try AVAudioSession.sharedInstance().setActive(true)
                 showArtwork(for: source.hasVideo ? nil : video)
-                install(AVPlayerItem(url: source.url), startingAt: start)
+                let item = AVPlayerItem(url: source.url)
+                item.preferredMaximumResolution = Self.resolution(Prefs.int(Prefs.maxHeight))
+                item.preferredMaximumResolutionForExpensiveNetworks = Self.resolution(Prefs.int(Prefs.maxHeightMobile))
+                if audioOnly, source.hasVideo {
+                    // No separate audio available, so at least keep the unwanted video small
+                    item.preferredMaximumResolution = Self.resolution(144)
+                }
+                install(item, startingAt: start)
             } catch {
                 guard !error.isCancellation, !Task.isCancelled else { return }
                 phase = .failed(error.localizedDescription)
@@ -193,13 +211,11 @@ final class PlayerController: NSObject {
     }
 
     private func install(_ item: AVPlayerItem, startingAt start: Double?) {
-        item.preferredMaximumResolution = Self.resolution(Prefs.int(Prefs.maxHeight))
-        item.preferredMaximumResolutionForExpensiveNetworks = Self.resolution(Prefs.int(Prefs.maxHeightMobile))
         viewController.canStartPictureInPictureAutomaticallyFromInline = Prefs.bool(Prefs.autoPiP)
         if let start, start > 5 {
             item.seek(to: CMTime(seconds: start, preferredTimescale: 600), completionHandler: nil)
         }
-        itemObservation = item.observe(\.status) { [weak self] item, _ in
+        itemObservation = item.observe(\.status) { @Sendable [weak self] item, _ in
             let status = item.status
             let message = item.error?.localizedDescription
             let id = ObjectIdentifier(item)
@@ -222,6 +238,7 @@ final class PlayerController: NSObject {
         guard isCurrent(id) else { return }
         switch status {
         case .readyToPlay:
+            pendingStart = nil
             phase = .ready
             updateNowPlaying()
         case .failed:
@@ -244,7 +261,7 @@ final class PlayerController: NSObject {
     // MARK: Observation
 
     private func observePlayer() {
-        observations.append(player.observe(\.timeControlStatus) { [weak self] _, _ in
+        observations.append(player.observe(\.timeControlStatus) { @Sendable [weak self] _, _ in
             Task { @MainActor in self?.playbackChanged() }
         })
         player.addPeriodicTimeObserver(forInterval: CMTime(seconds: 10, preferredTimescale: 1), queue: .main) {
@@ -291,7 +308,13 @@ final class PlayerController: NSObject {
             library.history(id)?.position = 0
             try? library.save()
         }
-        if hasNext { index += 1; startCurrent() }
+        if hasNext {
+            index += 1
+            startCurrent()
+        } else {
+            // Otherwise play would do nothing at the end
+            seek(to: 0)
+        }
     }
 
     private func saveProgress() {

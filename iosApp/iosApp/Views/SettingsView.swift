@@ -31,7 +31,7 @@ struct SettingsView: View {
             } header: {
                 Text("Privacy")
             } footer: {
-                Text("Everything is stored on this device only.")
+                Text("Stored only on this device and in its backups.")
             }
             Section {
                 Button("Import subscriptions", systemImage: "square.and.arrow.down") { isImporting = true }
@@ -72,6 +72,7 @@ struct SettingsView: View {
         .confirmationDialog("Clear the search history?", isPresented: $isClearingSearch, titleVisibility: .visible) {
             Button("Clear", role: .destructive) {
                 try? library.delete(model: SearchEntry.self)
+                ImageStore.shared.clear()
                 try? library.save()
             }
         }
@@ -85,6 +86,10 @@ struct SettingsView: View {
         // Files outside the app's own folder need this permission
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        // Thousands of subscriptions fit into this, anything larger is a different file
+        guard try url.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0 < 5 << 20 else {
+            throw CocoaError(.fileReadTooLarge)
+        }
         let transfer = try SubscriptionTransfer(data: Data(contentsOf: url))
         var known = Set(subscriptions.map(\.channelID))
         let new = transfer.channels.filter { known.insert($0.id).inserted }

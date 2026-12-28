@@ -4,7 +4,6 @@
 import AVFoundation
 import Observation
 import SwiftData
-import UIKit
 
 /// Downloads run while the app is open or playing in the background.
 // shortcut: iOS suspends the app shortly after leaving it, use a background URLSession if that is not enough
@@ -29,7 +28,7 @@ final class DownloadManager {
     init(library: ModelContext) { self.library = library }
 
     static func label(_ option: DownloadOption) -> String {
-        option.video.map { $0.qualityLabel ?? "\($0.height ?? 0)p" } ?? String(localized: "Audio only")
+        option.video.map { "\($0.height ?? 0)p" } ?? String(localized: "Audio only")
     }
 
     func start(_ video: Video, _ option: DownloadOption) {
@@ -39,7 +38,7 @@ final class DownloadManager {
         jobs.append(Job(id: id, video: video, option: option))
         tasks[id] = Task {
             await run(id, video, option)
-            tasks[id] = nil
+            if !Task.isCancelled { tasks[id] = nil }
         }
     }
 
@@ -51,12 +50,13 @@ final class DownloadManager {
         tasks[job.id] = Task {
             let options = (try? await YouTube.shared.streams(job.video.id))?.downloadOptions
             if !Task.isCancelled { await run(job.id, job.video, options?.first { $0.id == job.option.id } ?? job.option) }
-            tasks[job.id] = nil
+            if !Task.isCancelled { tasks[job.id] = nil }
         }
     }
 
     func cancel(_ id: String) {
-        tasks[id]?.cancel()
+        // Removed right away, so the same download can be started again
+        tasks.removeValue(forKey: id)?.cancel()
         jobs.removeAll { $0.id == id }
     }
 
@@ -77,8 +77,8 @@ final class DownloadManager {
 
     private func run(_ id: String, _ video: Video, _ option: DownloadOption) async {
         // Gives a download that is almost done the time to finish after leaving the app
-        let background = UIApplication.shared.beginBackgroundTask(withName: "download")
-        defer { UIApplication.shared.endBackgroundTask(background) }
+        let time = BackgroundTime("download")
+        defer { time.end() }
         do {
             let label = Self.label(option)
             let name = DownloadFile.name(title: video.title, videoID: video.id, quality: label, extension: option.fileExtension)
@@ -89,7 +89,7 @@ final class DownloadManager {
             try library.save()
             jobs.removeAll { $0.id == id }
         } catch {
-            guard !error.isCancellation, let position = jobs.firstIndex(where: { $0.id == id }) else { return }
+            guard !Task.isCancelled, let position = jobs.firstIndex(where: { $0.id == id }) else { return }
             jobs[position].error = error.localizedDescription
         }
     }
@@ -171,7 +171,7 @@ nonisolated enum DownloadFile {
         request.setValue("bytes=\(range.lowerBound)-\(range.upperBound)", forHTTPHeaderField: "Range")
         for attempt in 1... {
             do {
-                let (data, response) = try await URLSession.shared.data(for: request)
+                let (data, response) = try await YouTube.shared.session.data(for: request)
                 let code = (response as? HTTPURLResponse)?.statusCode ?? 0
                 guard code == 206 else { throw YouTubeError.http(code) }
                 guard data.count == range.count else { throw YouTubeError.badResponse }

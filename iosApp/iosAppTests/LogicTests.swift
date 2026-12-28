@@ -53,8 +53,8 @@ struct LogicTests {
 
     @Test func downloadNames() {
         #expect(DownloadFile.name(title: "a/b: \"c\"\n", videoID: "id", quality: "720p", extension: "mp4") == "a b c [id] 720p.mp4")
-        #expect(DownloadFile.name(title: "../..", videoID: "id", quality: "q", extension: "m4a") == " .. [id] q.m4a"
-            || !DownloadFile.name(title: "../..", videoID: "id", quality: "q", extension: "m4a").contains("/"))
+        let traversal = DownloadFile.name(title: "../../x", videoID: "id", quality: "q", extension: "m4a")
+        #expect(!traversal.contains("/") && !traversal.hasPrefix("."))
         let long = DownloadFile.name(title: String(repeating: "👨‍👩‍👧‍👦", count: 200), videoID: "id", quality: "q", extension: "mp4")
         #expect(long.utf8.count < 255)
     }

@@ -12,6 +12,7 @@ final class Feed {
     private(set) var failedCount = 0
     private(set) var updatedAt: Date?
 
+    @ObservationIgnored private var running: (ids: [String], task: Task<Void, Never>)?
     @ObservationIgnored private let file = URL.cachesDirectory.appending(path: "feed.json")
     private nonisolated static let limit = 500
 
@@ -20,8 +21,22 @@ final class Feed {
         videos = cached
     }
 
+    /// Runs in its own task, so leaving the screen does not throw away what was loaded.
     func refresh(_ channelIDs: [String]) async {
-        guard !isRefreshing else { return }
+        while let running {
+            if running.ids != channelIDs { running.task.cancel() }
+            await running.task.value
+            if running.ids == channelIDs { return }
+        }
+        let task = Task {
+            await update(channelIDs)
+            running = nil
+        }
+        running = (channelIDs, task)
+        await task.value
+    }
+
+    private func update(_ channelIDs: [String]) async {
         isRefreshing = true
         defer { isRefreshing = false }
 
