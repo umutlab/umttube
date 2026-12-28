@@ -143,8 +143,8 @@ nonisolated enum Parser {
             title: primary["title"].text,
             views: primary["viewCount"]["videoViewCountRenderer"]["viewCount"].text,
             date: primary["relativeDateText"].text ?? primary["dateText"].text,
-            likes: primary["videoActions"].first("likeButtonViewModel").first("defaultButtonViewModel")
-                ["buttonViewModel"]["title"].string,
+            likes: primary["videoActions"].first("likeButtonViewModel")
+                .first("defaultButtonViewModel")["buttonViewModel"]["title"].string,
             channel: channel,
             description: secondary["attributedDescription"].text ?? "",
             related: page(watch["secondaryResults"]).items,

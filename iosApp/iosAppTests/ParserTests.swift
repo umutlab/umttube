@@ -64,8 +64,8 @@ struct ParserTests {
         let root = try fixture("playlist_big")
         let page = try Parser.playlistPage(root)
         #expect(page.items.items.count >= 4)
-        let section = root["contents"]["twoColumnBrowseResultsRenderer"]["tabs"][0]["tabRenderer"]["content"]
-            ["sectionListRenderer"]["contents"][0]["itemSectionRenderer"]["contents"].array
+        let content = root["contents"]["twoColumnBrowseResultsRenderer"]["tabs"][0]["tabRenderer"]["content"]
+        let section = content["sectionListRenderer"]["contents"][0]["itemSectionRenderer"]["contents"].array
         #expect(page.items.continuation == Parser.continuation(try #require(section.last)))
     }
 

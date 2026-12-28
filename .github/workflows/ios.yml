@@ -25,8 +25,19 @@ env:
   PROJECT: -project iosApp/iosApp.xcodeproj -scheme iosApp
 
 jobs:
+  # Fails within seconds, before the scarce macOS runners are requested
+  syntax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: find iosApp -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
+
   # Independent of each other, so they run in parallel
   test:
+    needs: syntax
     runs-on: macos-26
     timeout-minutes: 30
     strategy:
@@ -63,6 +74,7 @@ jobs:
           if-no-files-found: ignore
 
   ipa:
+    needs: syntax
     runs-on: macos-26
     timeout-minutes: 30
     name: unsigned IPA
