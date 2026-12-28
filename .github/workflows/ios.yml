@@ -1,0 +1,87 @@
+name: iOS
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'iosApp/**'
+      - '.github/workflows/ios.yml'
+  push:
+    branches:
+      - dev
+      - ios
+    paths:
+      - 'iosApp/**'
+      - '.github/workflows/ios.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PROJECT: -project iosApp/iosApp.xcodeproj -scheme iosApp
+
+jobs:
+  # Independent of each other, so they run in parallel
+  test:
+    runs-on: macos-26
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - suite: iosAppTests
+            optional: false
+          # Uses the real YouTube, which blocks data centers from time to time
+          - suite: iosAppUITests
+            optional: true
+    name: ${{ matrix.suite }}
+    continue-on-error: ${{ matrix.optional }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Run tests
+        run: |
+          set -o pipefail
+          xcodebuild test $PROJECT -only-testing:${{ matrix.suite }} \
+            -destination 'platform=iOS Simulator,name=iPhone 17' \
+            -resultBundlePath results.xcresult CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E 'error:|warning:|✘|✔|Test Case|TEST|recorded an issue' || { tail -60 build.log; exit 1; }
+      - name: Export screenshots
+        if: always() && matrix.optional
+        run: xcrun xcresulttool export attachments --path results.xcresult --output-path screenshots
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ${{ matrix.suite }}
+          path: |
+            build.log
+            screenshots
+          if-no-files-found: ignore
+
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 30
+    name: unsigned IPA
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build $PROJECT -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO | tee build.log | grep -E 'error:|warning:|BUILD' || { tail -60 build.log; exit 1; }
+      - name: Package
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/umttube.app Payload/
+          zip -qry umttube-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v7
+        with:
+          name: umttube-unsigned-ipa
+          path: umttube-unsigned.ipa
+          if-no-files-found: error

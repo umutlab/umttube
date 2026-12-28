@@ -1,0 +1,635 @@
+{
+ "estimatedResults": "73417",
+ "contents": {
+  "twoColumnSearchResultsRenderer": {
+   "primaryContents": {
+    "sectionListRenderer": {
+     "contents": [
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "channelRenderer": {
+           "channelId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+           "title": {
+            "simpleText": "Linus Tech Tips"
+           },
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+             "canonicalBaseUrl": "/@LinusTechTips"
+            }
+           },
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "//yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s88-c-k-c0x00ffffff-no-rj-mo",
+              "width": 88,
+              "height": 88
+             },
+             {
+              "url": "//yt3.ggpht.com/gnvYLhXy8FAlPXZ2RTrkrgj-5kyt0vdE2FUGVOiKGdEZIa-wN5A-7nwZBlWJLzUMmoh1NWAU=s176-c-k-c0x00ffffff-no-rj-mo",
+              "width": 176,
+              "height": 176
+             }
+            ]
+           },
+           "descriptionSnippet": {
+            "runs": [
+             {
+              "text": "Linus",
+              "bold": true
+             },
+             {
+              "text": " Tech Tips is a passionate team of \"professionally curious\" experts in consumer technology and video production who aim to ..."
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "Linus Tech Tips",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+                "canonicalBaseUrl": "/@LinusTechTips"
+               }
+              }
+             }
+            ]
+           },
+           "videoCountText": {
+            "simpleText": "17M subscribers"
+           },
+           "ownerBadges": [
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "CHECK_CIRCLE_THICK"
+              },
+              "style": "BADGE_STYLE_TYPE_VERIFIED"
+             }
+            }
+           ],
+           "subscriberCountText": {
+            "simpleText": "@LinusTechTips"
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "Linus Tech Tips",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCXuqSBlHAE6Xw-yeJA0Tunw",
+                "canonicalBaseUrl": "/@LinusTechTips"
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "channelRenderer": {
+           "channelId": "UC6AnG7ZIsPYvJ5xpwgh93qQ",
+           "title": {
+            "simpleText": "gucklinus"
+           },
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "UC6AnG7ZIsPYvJ5xpwgh93qQ",
+             "canonicalBaseUrl": "/@gucklinus"
+            }
+           },
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "//yt3.ggpht.com/xsxhMay-hDq9iMMSjsK7zUHAvzY9Vh1ygo5T6KxLezjZt7YUZ0CTExhkTP_8oFui6DX1xKgWeeI=s88-c-k-c0x00ffffff-no-rj-mo",
+              "width": 88,
+              "height": 88
+             },
+             {
+              "url": "//yt3.ggpht.com/xsxhMay-hDq9iMMSjsK7zUHAvzY9Vh1ygo5T6KxLezjZt7YUZ0CTExhkTP_8oFui6DX1xKgWeeI=s176-c-k-c0x00ffffff-no-rj-mo",
+              "width": 176,
+              "height": 176
+             }
+            ]
+           },
+           "descriptionSnippet": {
+            "runs": [
+             {
+              "text": "Kontakt: "
+             },
+             {
+              "text": "linus",
+              "bold": true
+             },
+             {
+              "text": "@ng-influence.de Impressum: "
+             },
+             {
+              "text": "Linus",
+              "bold": true
+             },
+             {
+              "text": " H. c/o Michele Freitag-Skarjan Andreas-Gayk-Straße 5 24103 Kiel ..."
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "gucklinus",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UC6AnG7ZIsPYvJ5xpwgh93qQ",
+                "canonicalBaseUrl": "/@gucklinus"
+               }
+              }
+             }
+            ]
+           },
+           "videoCountText": {
+            "simpleText": "56.1K subscribers"
+           },
+           "subscriberCountText": {
+            "simpleText": "@gucklinus"
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "gucklinus",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UC6AnG7ZIsPYvJ5xpwgh93qQ",
+                "canonicalBaseUrl": "/@gucklinus"
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "channelRenderer": {
+           "channelId": "UCp3fpuyPI4w4_UrXpbgWmUg",
+           "title": {
+            "simpleText": "LINUS DANCER👑"
+           },
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "UCp3fpuyPI4w4_UrXpbgWmUg",
+             "canonicalBaseUrl": "/@linus_dancer"
+            }
+           },
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "//yt3.ggpht.com/Svf7ialZ7GhG5LM4riexGQPuugc_uXzVdy_Jywsq0h06GdkUJnxdkutH0nn7UygA-OV2SzTvyr4=s88-c-k-c0x00ffffff-no-rj-mo",
+              "width": 88,
+              "height": 88
+             },
+             {
+              "url": "//yt3.ggpht.com/Svf7ialZ7GhG5LM4riexGQPuugc_uXzVdy_Jywsq0h06GdkUJnxdkutH0nn7UygA-OV2SzTvyr4=s176-c-k-c0x00ffffff-no-rj-mo",
+              "width": 176,
+              "height": 176
+             }
+            ]
+           },
+           "descriptionSnippet": {
+            "runs": [
+             {
+              "text": "I'm "
+             },
+             {
+              "text": "Linus",
+              "bold": true
+             },
+             {
+              "text": ". A passionate dancer who turns every beat into a performance. I love expressing myself through dance, creating ..."
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "LINUS DANCER👑",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCp3fpuyPI4w4_UrXpbgWmUg",
+                "canonicalBaseUrl": "/@linus_dancer"
+               }
+              }
+             }
+            ]
+           },
+           "videoCountText": {
+            "simpleText": "13.9K subscribers"
+           },
+           "subscriberCountText": {
+            "simpleText": "@linus_dancer"
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "LINUS DANCER👑",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCp3fpuyPI4w4_UrXpbgWmUg",
+                "canonicalBaseUrl": "/@linus_dancer"
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "channelRenderer": {
+           "channelId": "UCnNXE0BSe5FBkZlBwAkLH7w",
+           "title": {
+            "simpleText": "Linus aufm Hof"
+           },
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "UCnNXE0BSe5FBkZlBwAkLH7w",
+             "canonicalBaseUrl": "/@LinusAufmHof"
+            }
+           },
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "//yt3.ggpht.com/SZ9a5NETTgt9oARj6B16Z-YBiZpTakd-ngal5rsZCKGgDaFv4hq3sk3poHhjb7gef6BUDiY8uA=s88-c-k-c0x00ffffff-no-rj-mo",
+              "width": 88,
+              "height": 88
+             },
+             {
+              "url": "//yt3.ggpht.com/SZ9a5NETTgt9oARj6B16Z-YBiZpTakd-ngal5rsZCKGgDaFv4hq3sk3poHhjb7gef6BUDiY8uA=s176-c-k-c0x00ffffff-no-rj-mo",
+              "width": 176,
+              "height": 176
+             }
+            ]
+           },
+           "descriptionSnippet": {
+            "runs": [
+             {
+              "text": "Hi, ich bin "
+             },
+             {
+              "text": "Linus",
+              "bold": true
+             },
+             {
+              "text": "! Dieses Jahr frisch von der Uni auf den Hof meiner Eltern Hier zeige ich, wie es ist, einen Hof zu leiten: ..."
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "Linus aufm Hof",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCnNXE0BSe5FBkZlBwAkLH7w",
+                "canonicalBaseUrl": "/@LinusAufmHof"
+               }
+              }
+             }
+            ]
+           },
+           "videoCountText": {
+            "simpleText": "8.22K subscribers"
+           },
+           "subscriberCountText": {
+            "simpleText": "@LinusAufmHof"
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "Linus aufm Hof",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCnNXE0BSe5FBkZlBwAkLH7w",
+                "canonicalBaseUrl": "/@LinusAufmHof"
+               }
+              }
+             }
+            ]
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "continuationItemRenderer": {
+        "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+        "continuationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN1",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        }
+       }
+      }
+     ],
+     "subMenu": {
+      "searchSubMenuRenderer": {}
+     },
+     "hideBottomSeparator": true,
+     "targetId": "search-feed"
+    }
+   }
+  }
+ },
+ "header": {
+  "searchHeaderRenderer": {
+   "chipBar": {
+    "chipCloudRenderer": {
+     "chips": [
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "All"
+        },
+        "isSelected": true,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Shorts"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN2",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Unwatched"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN3",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Videos"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN4",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      }
+     ],
+     "nextButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_RIGHT"
+       }
+      }
+     },
+     "previousButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_LEFT"
+       }
+      }
+     }
+    }
+   },
+   "searchFilterButton": {
+    "buttonRenderer": {
+     "style": "STYLE_TEXT",
+     "size": "SIZE_DEFAULT",
+     "isDisabled": false,
+     "text": {
+      "runs": [
+       {
+        "text": "Filters"
+       }
+      ]
+     },
+     "icon": {
+      "iconType": "TUNE"
+     },
+     "command": {
+      "openPopupAction": {
+       "popup": {
+        "searchFilterOptionsDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Search filters"
+           }
+          ]
+         },
+         "groups": [
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Type"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Videos"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Shorts"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Channels"
+               },
+               "status": "FILTER_STATUS_SELECTED",
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Playlists"
+               },
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Duration"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Under 3 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "3 - 20 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Over 20 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Upload date"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Today"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This week"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This month"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This year"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Features"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Live"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "4K"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "HD"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Subtitles/CC"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       },
+       "popupType": "DIALOG"
+      }
+     },
+     "iconPosition": "BUTTON_ICON_POSITION_TYPE_RIGHT_OF_TEXT"
+    }
+   }
+  }
+ },
+ "targetId": "search-page"
+}

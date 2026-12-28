@@ -1,0 +1,974 @@
+{
+ "contents": {
+  "twoColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Home"
+     }
+    },
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Videos"
+     }
+    },
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Live"
+     }
+    },
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Playlists",
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "itemSectionRenderer": {
+           "contents": [
+            {
+             "gridRenderer": {
+              "items": [
+               {
+                "lockupViewModel": {
+                 "contentImage": {
+                  "collectionThumbnailViewModel": {
+                   "primaryThumbnail": {
+                    "thumbnailViewModel": {
+                     "image": {
+                      "sources": [
+                       {
+                        "url": "https://i.ytimg.com/vi/upZTN2INpDc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 270
+                       }
+                      ]
+                     },
+                     "overlays": [
+                      {
+                       "thumbnailOverlayBadgeViewModel": {
+                        "thumbnailBadges": [
+                         {
+                          "thumbnailBadgeViewModel": {
+                           "icon": {
+                            "sources": [
+                             {
+                              "clientResource": {
+                               "imageName": "PLAYLISTS"
+                              }
+                             }
+                            ]
+                           },
+                           "text": "52 videos",
+                           "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                           "backgroundColor": {
+                            "lightTheme": 3349261,
+                            "darkTheme": 3349261
+                           }
+                          }
+                         }
+                        ],
+                        "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                       }
+                      },
+                      {
+                       "thumbnailHoverOverlayViewModel": {
+                        "icon": {
+                         "sources": [
+                          {
+                           "clientResource": {
+                            "imageName": "PLAY_ALL"
+                           }
+                          }
+                         ]
+                        },
+                        "text": {
+                         "content": "Play all"
+                        },
+                        "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                       }
+                      }
+                     ],
+                     "backgroundColor": {
+                      "lightTheme": 5844759,
+                      "darkTheme": 5844759
+                     }
+                    }
+                   },
+                   "stackColor": {
+                    "lightTheme": 10058603,
+                    "darkTheme": 9666934
+                   }
+                  }
+                 },
+                 "metadata": {
+                  "lockupMetadataViewModel": {
+                   "title": {
+                    "content": "Japan Vlogs"
+                   },
+                   "metadata": {
+                    "contentMetadataViewModel": {
+                     "metadataRows": [
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "Playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 8,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                               "canonicalBaseUrl": "/@PewDiePie"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      },
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "View full playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 18,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "VLPLYH8WvNV1YEnOwmzyWz4vR0HsX1Qn0PoU"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      }
+                     ],
+                     "delimiter": " • "
+                    }
+                   }
+                  }
+                 },
+                 "contentId": "PLYH8WvNV1YEnOwmzyWz4vR0HsX1Qn0PoU",
+                 "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+                 "itemPlayback": {
+                  "inlinePlayerData": {}
+                 }
+                }
+               },
+               {
+                "lockupViewModel": {
+                 "contentImage": {
+                  "collectionThumbnailViewModel": {
+                   "primaryThumbnail": {
+                    "thumbnailViewModel": {
+                     "image": {
+                      "sources": [
+                       {
+                        "url": "https://i.ytimg.com/vi/73XDeGdl94w/hqdefault.jpg",
+                        "width": 480,
+                        "height": 270
+                       }
+                      ]
+                     },
+                     "overlays": [
+                      {
+                       "thumbnailOverlayBadgeViewModel": {
+                        "thumbnailBadges": [
+                         {
+                          "thumbnailBadgeViewModel": {
+                           "icon": {
+                            "sources": [
+                             {
+                              "clientResource": {
+                               "imageName": "PLAYLISTS"
+                              }
+                             }
+                            ]
+                           },
+                           "text": "10 videos",
+                           "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                           "backgroundColor": {
+                            "lightTheme": 3353124,
+                            "darkTheme": 3353124
+                           }
+                          }
+                         }
+                        ],
+                        "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                       }
+                      },
+                      {
+                       "thumbnailHoverOverlayViewModel": {
+                        "icon": {
+                         "sources": [
+                          {
+                           "clientResource": {
+                            "imageName": "PLAY_ALL"
+                           }
+                          }
+                         ]
+                        },
+                        "text": {
+                         "content": "Play all"
+                        },
+                        "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                       }
+                      }
+                     ],
+                     "backgroundColor": {
+                      "lightTheme": 4142382,
+                      "darkTheme": 4142382
+                     }
+                    }
+                   },
+                   "stackColor": {
+                    "lightTheme": 10059886,
+                    "darkTheme": 9667446
+                   }
+                  }
+                 },
+                 "metadata": {
+                  "lockupMetadataViewModel": {
+                   "title": {
+                    "content": "Unlock Your Third Eye"
+                   },
+                   "metadata": {
+                    "contentMetadataViewModel": {
+                     "metadataRows": [
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "Playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 8,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                               "canonicalBaseUrl": "/@PewDiePie"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      },
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "View full playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 18,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "VLPLYH8WvNV1YElTIK2MfeGfBXobzCJCPHk4"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      }
+                     ],
+                     "delimiter": " • "
+                    }
+                   }
+                  }
+                 },
+                 "contentId": "PLYH8WvNV1YElTIK2MfeGfBXobzCJCPHk4",
+                 "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+                 "itemPlayback": {
+                  "inlinePlayerData": {}
+                 }
+                }
+               },
+               {
+                "lockupViewModel": {
+                 "contentImage": {
+                  "collectionThumbnailViewModel": {
+                   "primaryThumbnail": {
+                    "thumbnailViewModel": {
+                     "image": {
+                      "sources": [
+                       {
+                        "url": "https://i.ytimg.com/vi/wMGkB_t4BqA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 270
+                       }
+                      ]
+                     },
+                     "overlays": [
+                      {
+                       "thumbnailOverlayBadgeViewModel": {
+                        "thumbnailBadges": [
+                         {
+                          "thumbnailBadgeViewModel": {
+                           "icon": {
+                            "sources": [
+                             {
+                              "clientResource": {
+                               "imageName": "PLAYLISTS"
+                              }
+                             }
+                            ]
+                           },
+                           "text": "12 videos",
+                           "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                           "backgroundColor": {
+                            "lightTheme": 3352097,
+                            "darkTheme": 3352097
+                           }
+                          }
+                         }
+                        ],
+                        "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                       }
+                      },
+                      {
+                       "thumbnailHoverOverlayViewModel": {
+                        "icon": {
+                         "sources": [
+                          {
+                           "clientResource": {
+                            "imageName": "PLAY_ALL"
+                           }
+                          }
+                         ]
+                        },
+                        "text": {
+                         "content": "Play all"
+                        },
+                        "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                       }
+                      }
+                     ],
+                     "backgroundColor": {
+                      "lightTheme": 4140842,
+                      "darkTheme": 4140842
+                     }
+                    }
+                   },
+                   "stackColor": {
+                    "lightTheme": 10057579,
+                    "darkTheme": 9666166
+                   }
+                  }
+                 },
+                 "metadata": {
+                  "lockupMetadataViewModel": {
+                   "title": {
+                    "content": "TIKTOK"
+                   },
+                   "metadata": {
+                    "contentMetadataViewModel": {
+                     "metadataRows": [
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "Playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 8,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                               "canonicalBaseUrl": "/@PewDiePie"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      },
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "View full playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 18,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "VLPLYH8WvNV1YEmjTfV6NqdO359XiIoTEVPK"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      }
+                     ],
+                     "delimiter": " • "
+                    }
+                   }
+                  }
+                 },
+                 "contentId": "PLYH8WvNV1YEmjTfV6NqdO359XiIoTEVPK",
+                 "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+                 "itemPlayback": {
+                  "inlinePlayerData": {}
+                 }
+                }
+               },
+               {
+                "lockupViewModel": {
+                 "contentImage": {
+                  "collectionThumbnailViewModel": {
+                   "primaryThumbnail": {
+                    "thumbnailViewModel": {
+                     "image": {
+                      "sources": [
+                       {
+                        "url": "https://i.ytimg.com/vi/dgw9o2a39Q0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 270
+                       }
+                      ]
+                     },
+                     "overlays": [
+                      {
+                       "thumbnailOverlayBadgeViewModel": {
+                        "thumbnailBadges": [
+                         {
+                          "thumbnailBadgeViewModel": {
+                           "icon": {
+                            "sources": [
+                             {
+                              "clientResource": {
+                               "imageName": "PLAYLISTS"
+                              }
+                             }
+                            ]
+                           },
+                           "text": "6 videos",
+                           "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                           "backgroundColor": {
+                            "lightTheme": 3349529,
+                            "darkTheme": 3349529
+                           }
+                          }
+                         }
+                        ],
+                        "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                       }
+                      },
+                      {
+                       "thumbnailHoverOverlayViewModel": {
+                        "icon": {
+                         "sources": [
+                          {
+                           "clientResource": {
+                            "imageName": "PLAY_ALL"
+                           }
+                          }
+                         ]
+                        },
+                        "text": {
+                         "content": "Play all"
+                        },
+                        "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                       }
+                      }
+                     ],
+                     "backgroundColor": {
+                      "lightTheme": 4991526,
+                      "darkTheme": 4991526
+                     }
+                    }
+                   },
+                   "stackColor": {
+                    "lightTheme": 10055787,
+                    "darkTheme": 9664886
+                   }
+                  }
+                 },
+                 "metadata": {
+                  "lockupMetadataViewModel": {
+                   "title": {
+                    "content": "Resident Evil Village 8"
+                   },
+                   "metadata": {
+                    "contentMetadataViewModel": {
+                     "metadataRows": [
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "Playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 8,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                               "canonicalBaseUrl": "/@PewDiePie"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      },
+                      {
+                       "metadataParts": [
+                        {
+                         "text": {
+                          "content": "View full playlist",
+                          "commandRuns": [
+                           {
+                            "startIndex": 0,
+                            "length": 18,
+                            "onTap": {
+                             "innertubeCommand": {
+                              "browseEndpoint": {
+                               "browseId": "VLPLYH8WvNV1YEnP-0I1GhepTDq3VymHvlNT"
+                              }
+                             }
+                            }
+                           }
+                          ]
+                         }
+                        }
+                       ]
+                      }
+                     ],
+                     "delimiter": " • "
+                    }
+                   }
+                  }
+                 },
+                 "contentId": "PLYH8WvNV1YEnP-0I1GhepTDq3VymHvlNT",
+                 "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST"
+                }
+               },
+               {
+                "continuationItemRenderer": {
+                 "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+                 "continuationEndpoint": {
+                  "continuationCommand": {
+                   "token": "TOKEN1",
+                   "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                  }
+                 }
+                }
+               }
+              ],
+              "targetId": "browse-feedUC-lHJZR3Gqxm24_Vd_AJ5Ywplaylists104"
+             }
+            }
+           ]
+          }
+         }
+        ],
+        "subMenu": {
+         "channelSubMenuRenderer": {
+          "sortSetting": {
+           "sortFilterSubMenuRenderer": {
+            "subMenuItems": [
+             {
+              "title": "Date added (newest)",
+              "selected": true,
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                "canonicalBaseUrl": "/@PewDiePie"
+               }
+              }
+             },
+             {
+              "title": "Last video added",
+              "selected": false,
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+                "canonicalBaseUrl": "/@PewDiePie"
+               }
+              }
+             }
+            ],
+            "title": "Sort by",
+            "icon": {
+             "iconType": "SORT"
+            }
+           }
+          }
+         }
+        },
+        "targetId": "browse-feedUC-lHJZR3Gqxm24_Vd_AJ5Ywplaylists",
+        "disablePullToRefresh": true
+       }
+      }
+     }
+    },
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Posts"
+     }
+    },
+    {
+     "tabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Store"
+     }
+    },
+    {
+     "expandableTabRenderer": {
+      "endpoint": {
+       "browseEndpoint": {
+        "browseId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+        "canonicalBaseUrl": "/@PewDiePie"
+       }
+      },
+      "title": "Search",
+      "selected": false
+     }
+    }
+   ]
+  }
+ },
+ "header": {
+  "pageHeaderRenderer": {
+   "pageTitle": "PewDiePie",
+   "content": {
+    "pageHeaderViewModel": {
+     "title": {
+      "dynamicTextViewModel": {
+       "text": {
+        "content": "PewDiePie"
+       },
+       "maxLines": 2
+      }
+     },
+     "image": {
+      "decoratedAvatarViewModel": {
+       "avatar": {
+        "avatarViewModel": {
+         "image": {
+          "sources": [
+           {
+            "url": "https://yt3.googleusercontent.com/vik8mAiwHQbXiFyKfZ3__p55_VBdGvwxPpuPJBBwdbF0PjJxikXhrP-C3nLQAMAxGNd_-xQCIg=s72-c-k-c0x00ffffff-no-rj",
+            "width": 72,
+            "height": 72
+           },
+           {
+            "url": "https://yt3.googleusercontent.com/vik8mAiwHQbXiFyKfZ3__p55_VBdGvwxPpuPJBBwdbF0PjJxikXhrP-C3nLQAMAxGNd_-xQCIg=s120-c-k-c0x00ffffff-no-rj",
+            "width": 120,
+            "height": 120
+           },
+           {
+            "url": "https://yt3.googleusercontent.com/vik8mAiwHQbXiFyKfZ3__p55_VBdGvwxPpuPJBBwdbF0PjJxikXhrP-C3nLQAMAxGNd_-xQCIg=s160-c-k-c0x00ffffff-no-rj",
+            "width": 160,
+            "height": 160
+           }
+          ],
+          "processor": {
+           "borderImageProcessor": {
+            "circular": true
+           }
+          }
+         },
+         "avatarImageSize": "AVATAR_SIZE_XL"
+        }
+       }
+      }
+     },
+     "metadata": {
+      "contentMetadataViewModel": {
+       "metadataRows": [
+        {
+         "metadataParts": [
+          {
+           "text": {
+            "content": "@PewDiePie"
+           },
+           "enableTruncation": true
+          }
+         ]
+        },
+        {
+         "metadataParts": [
+          {
+           "text": {
+            "content": "109M subscribers"
+           },
+           "accessibilityLabel": "109 million subscribers"
+          },
+          {
+           "text": {
+            "content": "4.6K videos"
+           }
+          }
+         ]
+        }
+       ],
+       "delimiter": "•"
+      }
+     },
+     "description": {
+      "descriptionPreviewViewModel": {
+       "description": {
+        "content": "I make videos. "
+       },
+       "maxLines": 2,
+       "truncationText": {
+        "content": "...more"
+       },
+       "alwaysShowTruncationText": true
+      }
+     },
+     "attribution": {
+      "attributionViewModel": {
+       "text": {
+        "content": " Instagram",
+        "commandRuns": [
+         {
+          "startIndex": 0,
+          "length": 10,
+          "onTap": {
+           "innertubeCommand": {
+            "urlEndpoint": {
+             "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QVBBeU1haF9HN1JobHNiXzg3S2tzQ05hQkk5ZnxBTnNnTVlTY0Zkbk9UY1pweHNKYjlvQzh1elVGbnNvN19ibWtaLXd0M2J3TEQ2aVlIVFlqNVBINDFFeGdpSnV4YkNGTXJWSnN3RUhVSmpKN0FoMUV6UUxNYlVhRTY3czVwMmhS&q=https%3A%2F%2Fwww.instagram.com%2Fpewdiepie%2F",
+             "target": "TARGET_NEW_WINDOW"
+            }
+           }
+          }
+         }
+        ]
+       },
+       "suffix": {
+        "content": "and 2 more links",
+        "commandRuns": [
+         {
+          "startIndex": 0,
+          "length": 16,
+          "onTap": {
+           "innertubeCommand": {
+            "showEngagementPanelEndpoint": {
+             "engagementPanel": {
+              "engagementPanelSectionListRenderer": {
+               "header": {
+                "engagementPanelTitleHeaderRenderer": {
+                 "title": {
+                  "simpleText": "PewDiePie"
+                 },
+                 "visibilityButton": {
+                  "buttonRenderer": {
+                   "style": "STYLE_DEFAULT",
+                   "size": "SIZE_DEFAULT",
+                   "isDisabled": false,
+                   "icon": {
+                    "iconType": "CLOSE"
+                   },
+                   "command": {
+                    "changeEngagementPanelVisibilityAction": {
+                     "targetId": "6c64280e-0000-24a9-b99f-ac3eb15d10c8",
+                     "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+                    }
+                   }
+                  }
+                 }
+                }
+               },
+               "content": {
+                "sectionListRenderer": {
+                 "contents": [
+                  {
+                   "itemSectionRenderer": {
+                    "contents": [
+                     {
+                      "continuationItemRenderer": {
+                       "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+                       "continuationEndpoint": {
+                        "continuationCommand": {
+                         "token": "TOKEN2",
+                         "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                        }
+                       }
+                      }
+                     }
+                    ],
+                    "sectionIdentifier": "6c64280f-0000-24a9-b99f-ac3eb15d10c8",
+                    "targetId": "6c64280f-0000-24a9-b99f-ac3eb15d10c8"
+                   }
+                  }
+                 ],
+                 "scrollPaneStyle": {
+                  "scrollable": true
+                 }
+                }
+               },
+               "targetId": "6c64280e-0000-24a9-b99f-ac3eb15d10c8",
+               "identifier": {
+                "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+                "tag": "6c64280e-0000-24a9-b99f-ac3eb15d10c8"
+               }
+              }
+             },
+             "identifier": {
+              "surface": "ENGAGEMENT_PANEL_SURFACE_BROWSE",
+              "tag": "6c64280e-0000-24a9-b99f-ac3eb15d10c8"
+             },
+             "engagementPanelPresentationConfigs": {
+              "engagementPanelPopupPresentationConfig": {
+               "popupType": "PANEL_POPUP_TYPE_DIALOG"
+              }
+             }
+            }
+           }
+          }
+         }
+        ]
+       }
+      }
+     },
+     "banner": {
+      "imageBannerViewModel": {
+       "image": {
+        "sources": [
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w1060-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1060,
+          "height": 175
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1138,
+          "height": 188
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 1707,
+          "height": 283
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2120,
+          "height": 351
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w2276-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2276,
+          "height": 377
+         },
+         {
+          "url": "https://yt3.googleusercontent.com/vg_f9mYBpTkhj44RPlyu4ZN_qUwpSGhQ5zwXLCwZpZUJ12EtQlMf-HwI6MtB1Nv6h8oN9W3emA=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+          "width": 2560,
+          "height": 424
+         }
+        ]
+       },
+       "style": "IMAGE_BANNER_STYLE_INSET"
+      }
+     }
+    }
+   }
+  }
+ },
+ "metadata": {
+  "channelMetadataRenderer": {
+   "title": "PewDiePie",
+   "description": "I make videos.",
+   "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "channelConversionUrl": "https://www.youtube.com/measurement/follow_on/962985656/?backend=innertube&cname=1&cver=2_20260805_01_00&data=backend%3Dinnertube%3Bcname%3D1%3Bcver%3D2_20260805_01_00%3Bptype%3Dcview%3Btype%3Dcview%3Butuid%3D-lHJZR3Gqxm24_Vd_AJ5Yw&foc_id=-lHJZR3Gqxm24_Vd_AJ5Yw&label=followon_cvisit&ptype=cview&utuid=-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "externalId": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "keywords": "pewdiepie pewds gaming \"felix arvid ulf\" felix kjellberg",
+   "ownerUrls": [
+    "http://www.youtube.com/@PewDiePie"
+   ],
+   "avatar": {
+    "thumbnails": [
+     {
+      "url": "https://yt3.googleusercontent.com/vik8mAiwHQbXiFyKfZ3__p55_VBdGvwxPpuPJBBwdbF0PjJxikXhrP-C3nLQAMAxGNd_-xQCIg=s900-c-k-c0x00ffffff-no-rj",
+      "width": 900,
+      "height": 900
+     }
+    ]
+   },
+   "channelUrl": "https://www.youtube.com/channel/UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "isFamilySafe": true,
+   "availableCountryCodes": [
+    "BY",
+    "BZ",
+    "AW",
+    "VU"
+   ],
+   "androidDeepLink": "android-app://com.google.android.youtube/http/www.youtube.com/channel/UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "androidAppindexingLink": "android-app://com.google.android.youtube/http/www.youtube.com/channel/UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "iosAppindexingLink": "ios-app://544007664/vnd.youtube/www.youtube.com/channel/UC-lHJZR3Gqxm24_Vd_AJ5Yw",
+   "vanityChannelUrl": "http://www.youtube.com/@PewDiePie"
+  }
+ }
+}

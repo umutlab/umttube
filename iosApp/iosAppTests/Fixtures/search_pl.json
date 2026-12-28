@@ -1,0 +1,1254 @@
+{
+ "estimatedResults": "98597",
+ "contents": {
+  "twoColumnSearchResultsRenderer": {
+   "primaryContents": {
+    "sectionListRenderer": {
+     "contents": [
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/PUX1YnmGytM/hq720.jpg",
+                  "width": 360,
+                  "height": 202
+                 },
+                 {
+                  "url": "https://i.ytimg.com/vi/PUX1YnmGytM/hq720.jpg",
+                  "width": 720,
+                  "height": 404
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "PLAYLISTS"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "166 videos",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 3351836,
+                      "darkTheme": 3351836
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 4995114,
+                "darkTheme": 4995114
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 10059371,
+              "darkTheme": 9667190
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "Nhạc Chill TikTok - Nhạc Lofi Buồn Chill Nhẹ Nhàng Gây Nghiện 2026"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Mùa Đi Ngang Phố",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 16,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UChlBl-N4b_gmqhv2akFiiMg",
+                         "canonicalBaseUrl": "/@MuaNgangPho4U"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   },
+                   "icon": {
+                    "name": "CHECK_CIRCLE_FILLED",
+                    "height": 14,
+                    "width": 14,
+                    "accessibilityLabel": "Verified"
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 8,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UChlBl-N4b_gmqhv2akFiiMg",
+                         "canonicalBaseUrl": "/@MuaNgangPho4U"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Updated today"
+                   }
+                  }
+                 ]
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Nhạc Chill TikTok 2025 - Những Bản Nhạc Chill Nhẹ Nhàng Hay Nhất☘️Nhạc Lofi Chill Buồn Hot TikTok · 1:20:54",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 129,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "PUX1YnmGytM",
+                         "playlistId": "PL0NlNYU99BSMfNcGaEWqBWAh7vOtSzUid"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Playlist Nhạc Chill Thịnh Suy Hay Nhất: Nghe Em, Chuyện Rằng, Thắc Mắc · 40:24",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 93,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "GgE82Z2n6pg",
+                         "playlistId": "PL0NlNYU99BSMfNcGaEWqBWAh7vOtSzUid"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "View full playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 18,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "VLPL0NlNYU99BSMfNcGaEWqBWAh7vOtSzUid"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "nhạc chill, nhac chill, chill, nhạc chill tiktok, nhạc buồn, nhạc tik tok, lofi, nhạc lofi chill, nhạc tiktok, nhạc tik tok hot nhất hiện nay, nhạc chill nghe dễ ngủ, nhạc lofi, nhạc hot tiktok hiện nay, nhac tiktok, nhac lofi chill, nhạc nhẹ nhàng, nhạc chill buồn, nhạc nhẹ, nhạc hay, nhac hay, nhac nhe, lofi chill, nhac lofi, nhạc, nhạc chill lofi, lofi buồn, nhac buon, nhac, chill lofi, nhac ti"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "PL0NlNYU99BSMfNcGaEWqBWAh7vOtSzUid",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+           "itemPlayback": {
+            "inlinePlayerData": {}
+           }
+          }
+         },
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/zW5wpJY1rgQ/hq720.jpg",
+                  "width": 360,
+                  "height": 202
+                 },
+                 {
+                  "url": "https://i.ytimg.com/vi/zW5wpJY1rgQ/hq720.jpg",
+                  "width": 720,
+                  "height": 404
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "PLAYLISTS"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "6 videos",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 3085875,
+                      "darkTheme": 3085875
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 5384025,
+                "darkTheme": 5384025
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 9595801,
+              "darkTheme": 9402003
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "ＣＨＩＬＬ  ＤＲＩＶＥ 🚗 Lofi Beats To Focus To ~ 24/7 lofi hip hop radio [ Beats To Relax / Study To / Deep Focus ]"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Mimi Lofi Chill",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 15,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UCq9J_CUURRfbP7vm4VN_3xg",
+                         "canonicalBaseUrl": "/@mimilofichill"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 8,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UCq9J_CUURRfbP7vm4VN_3xg",
+                         "canonicalBaseUrl": "/@mimilofichill"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Ｎｉｇｈｔ Ｄｒｉｖｅ ~ lofi hip hop mix ~ beats to chill / drive to · 24:37:03",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 90,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "zW5wpJY1rgQ",
+                         "playlistId": "PLXIclLvfETS0GFbNbRpwCgh1CGwO6hLrv"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Chill Drive ~ lofi hip hop mix ~ Lofi beats to chill / drive to · 24:00:04",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 75,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "utLZ8CH3JaQ",
+                         "playlistId": "PLXIclLvfETS0GFbNbRpwCgh1CGwO6hLrv"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "View full playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 18,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "VLPLXIclLvfETS0GFbNbRpwCgh1CGwO6hLrv"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Welcome to \"Chill Drive 🚗,\" your constant source of lofi beats designed to enhance focus during your drive and provide a relaxing background for your journey. 🎶🚗\n\nThis playlist offers a 24/7 lofi hip-hop radio format, ensuring you have the perfect auditory companion whenever you hit the road. Whether you're commuting to work, embarking on a road trip, or simply enjoying a scenic drive, these sooth"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "PLXIclLvfETS0GFbNbRpwCgh1CGwO6hLrv",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+           "itemPlayback": {
+            "inlinePlayerData": {}
+           }
+          }
+         },
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/CFGLoQIhmow/hq720.jpg",
+                  "width": 360,
+                  "height": 202
+                 },
+                 {
+                  "url": "https://i.ytimg.com/vi/CFGLoQIhmow/hq720.jpg",
+                  "width": 720,
+                  "height": 404
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "PLAYLISTS"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "17 videos",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 3349011,
+                      "darkTheme": 3349011
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 5844258,
+                "darkTheme": 5844258
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 10056811,
+              "darkTheme": 9665654
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "Lofi girl best cleaning/studying/relaxing mix🧺📖🧖‍♀️"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Julie K",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 7,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UC2orWxYHA4LrVpmiHj4UzdQ",
+                         "canonicalBaseUrl": "/@julie-annekhoshnevissan8468"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 8,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UC2orWxYHA4LrVpmiHj4UzdQ",
+                         "canonicalBaseUrl": "/@julie-annekhoshnevissan8468"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "lofi hip hop mix 📚 beats to relax/study to (Part 1) · 2:54:02",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 65,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "CFGLoQIhmow",
+                         "playlistId": "PLe0XBeaAl1KElgUjwGuNtut0AdjryI4DD"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "lofi hip hop mix 📚 beats to relax/study to (Part 2) · 4:05:02",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 65,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "8b3fqIBrNW0",
+                         "playlistId": "PLe0XBeaAl1KElgUjwGuNtut0AdjryI4DD"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "View full playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 18,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "VLPLe0XBeaAl1KElgUjwGuNtut0AdjryI4DD"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Lofi girl/relaxing lofi music/cleaning/late night studing/morning.✨️✨️"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "PLe0XBeaAl1KElgUjwGuNtut0AdjryI4DD",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+           "itemPlayback": {
+            "inlinePlayerData": {}
+           }
+          }
+         },
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/1oahTaVIQvk/hq720.jpg",
+                  "width": 360,
+                  "height": 202
+                 },
+                 {
+                  "url": "https://i.ytimg.com/vi/1oahTaVIQvk/hq720.jpg",
+                  "width": 720,
+                  "height": 404
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "PLAYLISTS"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "43 videos",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 1976371,
+                      "darkTheme": 1976371
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 2964556,
+                "darkTheme": 2964556
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 7045785,
+              "darkTheme": 7767443
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "Chill Lofi Beats 🍃"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "the bootleg boy",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 15,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UC0fiLCwTmAukotCXYnqfj0A",
+                         "canonicalBaseUrl": "/@thebootlegboy"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   },
+                   "icon": {
+                    "name": "CHECK_CIRCLE_FILLED",
+                    "height": 14,
+                    "width": 14,
+                    "accessibilityLabel": "Verified"
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 8,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "UC0fiLCwTmAukotCXYnqfj0A",
+                         "canonicalBaseUrl": "/@thebootlegboy"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Floating City 🍃 Chill Lofi Beats · 2:03:14",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 46,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "1oahTaVIQvk",
+                         "playlistId": "PLOzDu-MXXLlj7croDcwz33c-a5rpNEBNe"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Enchanted Forest 🍃 Chill Lofi Beats · 2:02:41",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 49,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "7YmNvCy30FU",
+                         "playlistId": "PLOzDu-MXXLlj7croDcwz33c-a5rpNEBNe"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "View full playlist",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 18,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "browseEndpoint": {
+                         "browseId": "VLPLOzDu-MXXLlj7croDcwz33c-a5rpNEBNe"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "A collection of long lofi mixes"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "PLOzDu-MXXLlj7croDcwz33c-a5rpNEBNe",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+           "itemPlayback": {
+            "inlinePlayerData": {}
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "continuationItemRenderer": {
+        "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+        "continuationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN1",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        }
+       }
+      }
+     ],
+     "subMenu": {
+      "searchSubMenuRenderer": {}
+     },
+     "hideBottomSeparator": true,
+     "targetId": "search-feed"
+    }
+   }
+  }
+ },
+ "header": {
+  "searchHeaderRenderer": {
+   "chipBar": {
+    "chipCloudRenderer": {
+     "chips": [
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "All"
+        },
+        "isSelected": true,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Shorts"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN2",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Unwatched"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN3",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Videos"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN4",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      }
+     ],
+     "nextButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_RIGHT"
+       }
+      }
+     },
+     "previousButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_LEFT"
+       }
+      }
+     }
+    }
+   },
+   "searchFilterButton": {
+    "buttonRenderer": {
+     "style": "STYLE_TEXT",
+     "size": "SIZE_DEFAULT",
+     "isDisabled": false,
+     "text": {
+      "runs": [
+       {
+        "text": "Filters"
+       }
+      ]
+     },
+     "icon": {
+      "iconType": "TUNE"
+     },
+     "command": {
+      "openPopupAction": {
+       "popup": {
+        "searchFilterOptionsDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Search filters"
+           }
+          ]
+         },
+         "groups": [
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Type"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Videos"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Shorts"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Channels"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Playlists"
+               },
+               "status": "FILTER_STATUS_SELECTED",
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Duration"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Under 3 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "3 - 20 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Over 20 minutes"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Upload date"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Today"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This week"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This month"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This year"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Features"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Live"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "4K"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "HD"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Subtitles/CC"
+               },
+               "status": "FILTER_STATUS_DISABLED"
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       },
+       "popupType": "DIALOG"
+      }
+     },
+     "iconPosition": "BUTTON_ICON_POSITION_TYPE_RIGHT_OF_TEXT"
+    }
+   }
+  }
+ },
+ "targetId": "search-page"
+}

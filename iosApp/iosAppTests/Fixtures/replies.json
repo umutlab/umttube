@@ -1,0 +1,173 @@
+{
+ "onResponseReceivedEndpoints": [
+  {
+   "appendContinuationItemsAction": {
+    "continuationItems": [
+     {
+      "commentViewModel": {
+       "commentKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SDlFYmtvb2hqICgoAQ%3D%3D",
+       "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zH9Ebkoohj",
+       "inlineRepliesKey": "empty_inline_replies"
+      }
+     },
+     {
+      "commentViewModel": {
+       "commentKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SEZ3NXdTWkFSICgoAQ%3D%3D",
+       "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHFw5wSZAR",
+       "inlineRepliesKey": "empty_inline_replies"
+      }
+     },
+     {
+      "commentViewModel": {
+       "commentKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFFCcC12RzhpICgoAQ%3D%3D",
+       "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHQBp-vG8i",
+       "inlineRepliesKey": "empty_inline_replies"
+      }
+     },
+     {
+      "commentViewModel": {
+       "commentKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFQ3aFVMYTdnICgoAQ%3D%3D",
+       "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHT7hULa7g",
+       "inlineRepliesKey": "empty_inline_replies"
+      }
+     },
+     {
+      "continuationItemRenderer": {
+       "button": {
+        "buttonRenderer": {
+         "text": {
+          "runs": [
+           {
+            "text": "Show more replies"
+           }
+          ]
+         },
+         "icon": {
+          "iconType": "SUBDIRECTORY_ARROW_RIGHT"
+         },
+         "command": {
+          "continuationCommand": {
+           "token": "TOKEN1",
+           "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+          }
+         }
+        }
+       }
+      }
+     }
+    ],
+    "targetId": "comment-replies-item-UgwPwTibxdgqCHZxktd4AaABAg"
+   }
+  }
+ ],
+ "frameworkUpdates": {
+  "entityBatchUpdate": {
+   "mutations": [
+    {
+     "entityKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SDlFYmtvb2hqICgoAQ%3D%3D",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "commentEntityPayload": {
+       "key": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SDlFYmtvb2hqICgoAQ%3D%3D",
+       "properties": {
+        "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zH9Ebkoohj",
+        "content": {
+         "content": "Comment 1"
+        },
+        "publishedTime": "7 years ago"
+       },
+       "author": {
+        "displayName": "@user1",
+        "avatarThumbnailUrl": "https://yt3.ggpht.com/avatar",
+        "channelId": "UCuser1"
+       },
+       "toolbar": {
+        "likeCountNotliked": "3.3K",
+        "replyCount": ""
+       },
+       "readMoreLogging": {}
+      }
+     }
+    },
+    {
+     "entityKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SEZ3NXdTWkFSICgoAQ%3D%3D",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "commentEntityPayload": {
+       "key": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SEZ3NXdTWkFSICgoAQ%3D%3D",
+       "properties": {
+        "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHFw5wSZAR",
+        "content": {
+         "content": "Comment 2"
+        },
+        "publishedTime": "7 years ago"
+       },
+       "author": {
+        "displayName": "@user2",
+        "avatarThumbnailUrl": "https://yt3.ggpht.com/avatar",
+        "channelId": "UCuser2"
+       },
+       "toolbar": {
+        "likeCountNotliked": "2.5K",
+        "replyCount": ""
+       },
+       "readMoreLogging": {}
+      }
+     }
+    },
+    {
+     "entityKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFFCcC12RzhpICgoAQ%3D%3D",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "commentEntityPayload": {
+       "key": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFFCcC12RzhpICgoAQ%3D%3D",
+       "properties": {
+        "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHQBp-vG8i",
+        "content": {
+         "content": "Comment 3"
+        },
+        "publishedTime": "7 years ago"
+       },
+       "author": {
+        "displayName": "@user3",
+        "avatarThumbnailUrl": "https://yt3.ggpht.com/avatar",
+        "channelId": "UCuser3"
+       },
+       "toolbar": {
+        "likeCountNotliked": "2.4K",
+        "replyCount": ""
+       },
+       "readMoreLogging": {}
+      }
+     }
+    },
+    {
+     "entityKey": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFQ3aFVMYTdnICgoAQ%3D%3D",
+     "type": "ENTITY_MUTATION_TYPE_REPLACE",
+     "payload": {
+      "commentEntityPayload": {
+       "key": "EjFVZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZy44ejlVWk1WMjBMUDh6SFQ3aFVMYTdnICgoAQ%3D%3D",
+       "properties": {
+        "commentId": "UgwPwTibxdgqCHZxktd4AaABAg.8z9UZMV20LP8zHT7hULa7g",
+        "content": {
+         "content": "Comment 4"
+        },
+        "publishedTime": "7 years ago (edited)"
+       },
+       "author": {
+        "displayName": "@user4",
+        "avatarThumbnailUrl": "https://yt3.ggpht.com/avatar",
+        "channelId": "UCuser4"
+       },
+       "toolbar": {
+        "likeCountNotliked": "2.1K",
+        "replyCount": ""
+       },
+       "readMoreLogging": {}
+      }
+     }
+    }
+   ]
+  }
+ }
+}

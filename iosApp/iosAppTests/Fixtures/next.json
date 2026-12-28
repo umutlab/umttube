@@ -1,0 +1,1669 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {},
+      {
+       "videoPrimaryInfoRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+          }
+         ]
+        },
+        "viewCount": {
+         "videoViewCountRenderer": {
+          "viewCount": {
+           "simpleText": "1,850,652,901 views"
+          },
+          "extraShortViewCount": {
+           "simpleText": "1.8B"
+          },
+          "entityKey": "EgtkUXc0dzlXZ1hjUSDCASgB",
+          "originalViewCount": "1850652901"
+         }
+        },
+        "videoActions": {
+         "menuRenderer": {
+          "items": [
+           {
+            "menuServiceItemRenderer": {
+             "text": {
+              "runs": [
+               {
+                "text": "Report"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "FLAG"
+             }
+            }
+           }
+          ],
+          "topLevelButtons": [
+           {
+            "segmentedLikeDislikeButtonViewModel": {
+             "likeButtonViewModel": {
+              "likeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "19M",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "likeEndpoint": {
+                                 "status": "LIKE",
+                                 "target": {
+                                  "videoId": "dQw4w9WgXcQ"
+                                 },
+                                 "likeParams": "Cg0KC2RRdzR3OVdnWGNRIAAyDAiL5snZBhCbtoLhAg%3D%3D"
+                                }
+                               },
+                               "idamTag": "66426"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 19,604,371 other people",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button"
+                  }
+                 },
+                 "toggledButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "19M",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "likeEndpoint": {
+                         "status": "INDIFFERENT",
+                         "target": {
+                          "videoId": "dQw4w9WgXcQ"
+                         },
+                         "removeLikeParams": "Cg0KC2RRdzR3OVdnWGNRGAAqDAiL5snZBhC_gYThAg%3D%3D"
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 19,604,371 other people",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button"
+                  }
+                 },
+                 "identifier": "watch-like",
+                 "isTogglingDisabled": true
+                }
+               },
+               "likeStatusEntityKey": "EgtkUXc0dzlXZ1hjUSA-KAE%3D",
+               "likeStatusEntity": {
+                "key": "EgtkUXc0dzlXZ1hjUSA-KAE%3D",
+                "likeStatus": "INDIFFERENT"
+               }
+              }
+             },
+             "dislikeButtonViewModel": {
+              "dislikeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "DISLIKE",
+                   "title": "Dislike",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Don't like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "likeEndpoint": {
+                                 "status": "DISLIKE",
+                                 "target": {
+                                  "videoId": "dQw4w9WgXcQ"
+                                 },
+                                 "dislikeParams": "Cg0KC2RRdzR3OVdnWGNREAAiDAiL5snZBhDxgIbhAg%3D%3D"
+                                }
+                               },
+                               "idamTag": "66425"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "Dislike this video",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.dislike.button"
+                  }
+                 },
+                 "toggledButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "DISLIKE",
+                   "title": "Dislike",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "likeEndpoint": {
+                         "status": "INDIFFERENT",
+                         "target": {
+                          "videoId": "dQw4w9WgXcQ"
+                         },
+                         "removeLikeParams": "Cg0KC2RRdzR3OVdnWGNRGAAqDAiL5snZBhDHrIbhAg%3D%3D"
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "Dislike this video",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.dislike.button"
+                  }
+                 },
+                 "isTogglingDisabled": true
+                }
+               },
+               "dislikeEntityKey": "EgtkUXc0dzlXZ1hjUSA-KAE%3D"
+              }
+             },
+             "iconType": "LIKE_ICON_TYPE_UNKNOWN",
+             "likeCountEntity": {
+              "key": "EgtkUXc0dzlXZ1hjUSC9AygB",
+              "likeCountIfLiked": {
+               "content": "19M"
+              },
+              "likeCountIfDisliked": {
+               "content": "19M"
+              },
+              "likeCountIfIndifferent": {
+               "content": "19M"
+              },
+              "expandedLikeCountIfLiked": {
+               "content": "19,604,371"
+              },
+              "expandedLikeCountIfDisliked": {
+               "content": "19,604,370"
+              },
+              "expandedLikeCountIfIndifferent": {
+               "content": "19,604,370"
+              },
+              "likeCountLabel": {
+               "content": "Likes"
+              },
+              "likeButtonA11yText": {
+               "content": "like this video along with 19,604,371 other people"
+              },
+              "likeCountIfLikedNumber": "19604371",
+              "likeCountIfDislikedNumber": "19604370",
+              "likeCountIfIndifferentNumber": "19604370",
+              "shouldExpandLikeCount": false,
+              "sentimentFactoidA11yTextIfLiked": {
+               "content": "19,604,371 likes"
+              },
+              "sentimentFactoidA11yTextIfDisliked": {
+               "content": "19,604,370 likes"
+              }
+             },
+             "dynamicLikeCountUpdateData": {
+              "updateStatusKey": "like_count_update_status_key",
+              "placeholderLikeCountValuesKey": "like_count_placeholder_values_key",
+              "updateDelayLoopId": "like_count_update_delay_loop_id",
+              "updateDelaySec": 5
+             },
+             "teasersOrderEntityKey": "EgtkUXc0dzlXZ1hjUSD8AygB"
+            }
+           },
+           {
+            "buttonViewModel": {
+             "iconName": "SHARE",
+             "title": "Share",
+             "onTap": {
+              "serialCommand": {
+               "commands": [
+                {
+                 "logGestureCommand": {
+                  "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                 }
+                },
+                {
+                 "innertubeCommand": {
+                  "shareEntityServiceEndpoint": {
+                   "serializedShareEntity": "CgtkUXc0dzlXZ1hjUaABAQ%3D%3D",
+                   "commands": [
+                    {
+                     "openPopupAction": {
+                      "popup": {
+                       "unifiedSharePanelRenderer": {
+                        "showLoadingSpinner": true
+                       }
+                      },
+                      "popupType": "DIALOG",
+                      "beReused": true
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               ]
+              }
+             },
+             "accessibilityText": "Share",
+             "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+             "isFullWidth": false,
+             "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+             "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+             "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE",
+             "accessibilityId": "id.video.share.button"
+            }
+           }
+          ],
+          "flexibleItems": [
+           {
+            "menuFlexibleItemRenderer": {
+             "menuItem": {
+              "menuServiceItemRenderer": {
+               "text": {
+                "runs": [
+                 {
+                  "text": "Save"
+                 }
+                ]
+               },
+               "icon": {
+                "iconType": "PLAYLIST_ADD"
+               }
+              }
+             },
+             "topLevelButton": {
+              "buttonViewModel": {
+               "iconName": "PLAYLIST_ADD",
+               "title": "Save",
+               "onTap": {
+                "serialCommand": {
+                 "commands": [
+                  {
+                   "logGestureCommand": {
+                    "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                   }
+                  },
+                  {
+                   "innertubeCommand": {
+                    "modalEndpoint": {
+                     "modal": {
+                      "modalWithTitleAndButtonRenderer": {
+                       "title": {
+                        "runs": [
+                         {
+                          "text": "Want to watch this again later?"
+                         }
+                        ]
+                       },
+                       "content": {
+                        "runs": [
+                         {
+                          "text": "Sign in to add this video to a playlist."
+                         }
+                        ]
+                       },
+                       "button": {
+                        "buttonRenderer": {
+                         "style": "STYLE_MONO_FILLED",
+                         "size": "SIZE_DEFAULT",
+                         "isDisabled": false,
+                         "text": {
+                          "simpleText": "Sign in"
+                         },
+                         "navigationEndpoint": {
+                          "signInEndpoint": {
+                           "nextEndpoint": {
+                            "watchEndpoint": {
+                             "videoId": "dQw4w9WgXcQ"
+                            }
+                           },
+                           "idamTag": "66427"
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 ]
+                }
+               },
+               "accessibilityText": "Save to playlist",
+               "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+               "isFullWidth": false,
+               "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+               "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT"
+              }
+             }
+            }
+           }
+          ]
+         }
+        },
+        "updatedMetadataEndpoint": {
+         "updatedMetadataEndpoint": {
+          "videoId": "dQw4w9WgXcQ",
+          "initialDelayMs": 300000
+         }
+        },
+        "superTitleLink": {
+         "runs": [
+          {
+           "text": "#RickAstley",
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "FEhashtag"
+            }
+           }
+          },
+          {
+           "text": " "
+          },
+          {
+           "text": "#NeverGonnaGiveYouUp",
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "FEhashtag"
+            }
+           }
+          },
+          {
+           "text": " "
+          },
+          {
+           "text": "#OfficialMusicVideo",
+           "navigationEndpoint": {
+            "browseEndpoint": {
+             "browseId": "FEhashtag"
+            }
+           }
+          }
+         ]
+        },
+        "dateText": {
+         "simpleText": "Oct 24, 2009"
+        },
+        "relativeDateText": {
+         "simpleText": "17 years ago"
+        }
+       }
+      },
+      {
+       "videoSecondaryInfoRenderer": {
+        "owner": {
+         "videoOwnerRenderer": {
+          "thumbnail": {
+           "thumbnails": [
+            {
+             "url": "https://yt3.ggpht.com/Od7ZmAf1AgokI-aygRM5iE01svBlRo-FKTWycN8WQVX5IM4fZ-TUTbB8q7vEXI9tEP9l2NdOeuE=s48-c-k-c0x00ffffff-no-rj",
+             "width": 48,
+             "height": 48
+            },
+            {
+             "url": "https://yt3.ggpht.com/Od7ZmAf1AgokI-aygRM5iE01svBlRo-FKTWycN8WQVX5IM4fZ-TUTbB8q7vEXI9tEP9l2NdOeuE=s88-c-k-c0x00ffffff-no-rj",
+             "width": 88,
+             "height": 88
+            },
+            {
+             "url": "https://yt3.ggpht.com/Od7ZmAf1AgokI-aygRM5iE01svBlRo-FKTWycN8WQVX5IM4fZ-TUTbB8q7vEXI9tEP9l2NdOeuE=s176-c-k-c0x00ffffff-no-rj",
+             "width": 176,
+             "height": 176
+            }
+           ]
+          },
+          "title": {
+           "runs": [
+            {
+             "text": "Rick Astley",
+             "navigationEndpoint": {
+              "browseEndpoint": {
+               "browseId": "UCuAXFkgsw1L7xaCfnd5JJOw",
+               "canonicalBaseUrl": "/channel/UCuAXFkgsw1L7xaCfnd5JJOw"
+              }
+             }
+            }
+           ]
+          },
+          "navigationEndpoint": {
+           "browseEndpoint": {
+            "browseId": "UCuAXFkgsw1L7xaCfnd5JJOw",
+            "canonicalBaseUrl": "/@RickAstleyYT"
+           }
+          },
+          "subscriberCountText": {
+           "simpleText": "4.57M subscribers"
+          },
+          "badges": [
+           {
+            "metadataBadgeRenderer": {
+             "icon": {
+              "iconType": "AUDIO_BADGE"
+             },
+             "style": "BADGE_STYLE_TYPE_VERIFIED_ARTIST"
+            }
+           }
+          ]
+         }
+        },
+        "showMoreText": {
+         "simpleText": "...more"
+        },
+        "showLessText": {
+         "simpleText": "Show less"
+        },
+        "defaultExpanded": false,
+        "descriptionCollapsedLines": 3,
+        "showMoreCommand": {
+         "commandExecutorCommand": {
+          "commands": [
+           {
+            "changeEngagementPanelVisibilityAction": {
+             "targetId": "engagement-panel-structured-description",
+             "visibility": "ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"
+            }
+           },
+           {
+            "scrollToEngagementPanelCommand": {
+             "targetId": "engagement-panel-structured-description"
+            }
+           }
+          ]
+         }
+        },
+        "showLessCommand": {
+         "changeEngagementPanelVisibilityAction": {
+          "targetId": "engagement-panel-structured-description",
+          "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+         }
+        },
+        "attributedDescription": {
+         "content": "The official video for “Never Gonna Give You Up” by Rick Astley. \n\nNever: The Autobiography 📚 OUT NOW! \nFollow this link to get your copy and listen to Rick’s ‘Never’ playlist ❤️ #RickAstleyNever\nhttps://linktr.ee/rickastleynever\n\n“Never Gonna Give You Up” was a global smash on its release in July 1987, topping the charts in 25 countries including Rick’s native UK and the US Billboard Hot 100.  It",
+         "commandRuns": [
+          {
+           "startIndex": 180,
+           "length": 16,
+           "onTap": {
+            "innertubeCommand": {
+             "browseEndpoint": {
+              "browseId": "FEhashtag"
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 197,
+           "length": 33,
+           "onTap": {
+            "innertubeCommand": {
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hZ3V4U3pSUGZtUWh3aktlczNNcVl4R3xBTnNnTVlSZVBOTjhpZlN1TnlNUzRGN3NkbjhwNGhEay1jWGlCLVp3WWhyelFWSzlSV1dnM19SNzZSb3hodzFuSWZBZWF0T3ZUQlhacDJ0TXg1ZDM5SUdRZ2Rab3dKQTE5SXZv&q=https%3A%2F%2Flinktr.ee%2Frickastleynever",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 985,
+           "length": 33,
+           "onTap": {
+            "innertubeCommand": {
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1haG9XWGVpVEpNRG9QQlhJczdnbDVGdnxBTnNnTVlSazVBSWJ5UkNvZDlVREpiLXU2a0dqWEdCRnhzY2hQUTQtUEM0YzdtWkZVX2pFczZ1T2JQNER1azdaQ3V5M0FCYmlyNERxWklial85ci1ONDVCREJZQkl4QktvZ2pv&q=https%3A%2F%2FRickAstley.lnk.to%2FYTSubID",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 1050,
+           "length": 36,
+           "onTap": {
+            "innertubeCommand": {
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1ham1pb0NEUTVocWF3ZVozWUtlWXN6RnxBTnNnTVlUelVYT1RWSW5IcWcxZHlicjB5dm5wTlZyYkw5bHU1Y2RmQ0tBU3d0Z3lTZmFnQ3RDdWpyaFpMM2s5Rktya0oyc3lldWE3SU9CRHlqMDlkNVYyWEIxa1cwbmh1ZVlF&q=https%3A%2F%2FRickAstley.lnk.to%2FFBFollowID",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          }
+         ]
+        },
+        "headerRuns": [
+         {
+          "startIndex": 0,
+          "length": 180,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 180,
+          "length": 16,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 196,
+          "length": 1,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 197,
+          "length": 33,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         }
+        ]
+       }
+      },
+      {
+       "compositeVideoPrimaryInfoRenderer": {}
+      }
+     ]
+    }
+   },
+   "secondaryResults": {
+    "secondaryResults": {
+     "results": [
+      {
+       "lockupViewModel": {
+        "contentImage": {
+         "thumbnailViewModel": {
+          "image": {
+           "sources": [
+            {
+             "url": "https://i.ytimg.com/vi/9YnxXEE-fvU/hqdefault.jpg",
+             "width": 168,
+             "height": 94
+            },
+            {
+             "url": "https://i.ytimg.com/vi/9YnxXEE-fvU/hqdefault.jpg",
+             "width": 336,
+             "height": 188
+            }
+           ]
+          },
+          "overlays": [
+           {
+            "thumbnailBottomOverlayViewModel": {
+             "badges": [
+              {
+               "thumbnailBadgeViewModel": {
+                "icon": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "MUSIC"
+                   }
+                  }
+                 ]
+                },
+                "text": "5:13",
+                "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                "animationActivationTargetId": "9YnxXEE-fvU",
+                "animatedText": "Now playing",
+                "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+                "inlinePlaybackBadgeData": {
+                 "replicateAsTimestamp": true
+                }
+               }
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        "metadata": {
+         "lockupMetadataViewModel": {
+          "title": {
+           "content": "真夜中のドア〜stay with me"
+          },
+          "image": {
+           "decoratedAvatarViewModel": {
+            "avatar": {
+             "avatarViewModel": {
+              "image": {
+               "sources": [
+                {
+                 "url": "https://yt3.ggpht.com/wmt0pq4qtC_WK7xgEEixEWmeObkbmjyvj2sr0xpXo3mRy_R1yNhAfBq_Xx6H0Z9qBlIQ1-L_vg=s88-c-k-c0x00ffffff-no-rj",
+                 "width": 68,
+                 "height": 68
+                }
+               ]
+              },
+              "avatarImageSize": "AVATAR_SIZE_M"
+             }
+            },
+            "a11yLabel": "Go to channel Miki Matsubara Official \"stay with me\""
+           }
+          },
+          "metadata": {
+           "contentMetadataViewModel": {
+            "metadataRows": [
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "Miki Matsubara Official \"stay with me\""
+                }
+               }
+              ]
+             },
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "14M"
+                },
+                "accessibilityLabel": "14 million views",
+                "leadingIcon": {
+                 "name": "PLAY_ARROW_OUTLINED",
+                 "height": 12,
+                 "width": 12,
+                 "marginEndToken": {
+                  "spacing": 2
+                 }
+                }
+               },
+               {
+                "text": {
+                 "content": "1y ago"
+                },
+                "accessibilityLabel": "1 year ago"
+               }
+              ]
+             }
+            ],
+            "delimiter": " "
+           }
+          }
+         }
+        },
+        "contentId": "9YnxXEE-fvU",
+        "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+       }
+      },
+      {
+       "reelShelfRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "Shorts remixing this video"
+          }
+         ]
+        },
+        "items": [
+         {
+          "shortsLockupViewModel": {
+           "entityId": "shorts-shelf-item-X4dGtpUD3gA",
+           "accessibilityText": "Rick Astley – Never Gonna Give You Up 1987 vs 2022 ✨ 35 Years Later  #rickastley #80smusic, 3 million views - play Short",
+           "onTap": {
+            "innertubeCommand": {
+             "reelWatchEndpoint": {
+              "videoId": "X4dGtpUD3gA",
+              "thumbnail": {
+               "thumbnails": [
+                {
+                 "url": "https://i.ytimg.com/vi/X4dGtpUD3gA/frame0.jpg",
+                 "width": 1080,
+                 "height": 1920
+                }
+               ],
+               "isOriginalAspectRatio": true
+              },
+              "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+              "sequenceParams": "CgtYNGRHdHBVRDNnQSqaAQoNCgtYNGRHdHBVRDNnQQoNCgtLVU0ycDJXZWljZwoNCgtxbjVsV08zOUNxTQoNCgszSUpmelZNZWk3MAoNCgt1dzNUejNrenktQQoNCgtMZXZZRHFNMk5ncwoNCgt6SENES3JVQ3UzUQoNCgtUOXI2a2pWQlRvawoNCgtxc3dTQkpxbV9zMAoNCgt4by1URTdsOHAtbxAAGB5QGWgB4gEnCgtkUXc0dzlXZ1hjURIYVUN1QVhGa2dzdzFMN3hhQ2ZuZDVKSk93",
+              "ustreamerConfig": "CAw=",
+              "nofollow": true
+             }
+            }
+           },
+           "menuOnTap": {
+            "innertubeCommand": {
+             "showSheetCommand": {
+              "panelLoadingStrategy": {
+               "inlineContent": {
+                "sheetViewModel": {
+                 "content": {
+                  "listViewModel": {
+                   "listItems": [
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Add to queue"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "ADD_TO_QUEUE_TAIL"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    },
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Send feedback"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "FEEDBACK"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           "indexInCollection": 0,
+           "menuOnTapA11yLabel": "More actions",
+           "overlayMetadata": {
+            "primaryText": {
+             "content": "Rick Astley – Never Gonna Give You Up 1987 vs 2022 ✨ 35 Years Later  #rickastley #80smusic"
+            },
+            "secondRow": {
+             "metadataParts": [
+              {
+               "text": {
+                "content": "3M views"
+               }
+              }
+             ]
+            }
+           },
+           "thumbnailViewModel": {
+            "thumbnailViewModel": {
+             "image": {
+              "sources": [
+               {
+                "url": "https://i.ytimg.com/vi/X4dGtpUD3gA/oardefault.jpg",
+                "width": 405,
+                "height": 720
+               },
+               {
+                "url": "https://i.ytimg.com/vi/X4dGtpUD3gA/oardefault.jpg",
+                "width": 405,
+                "height": 608
+               }
+              ]
+             }
+            }
+           },
+           "stackedFrameData": {},
+           "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+          }
+         },
+         {
+          "shortsLockupViewModel": {
+           "entityId": "shorts-shelf-item-KUM2p2Weicg",
+           "accessibilityText": "Rick Roll, but in Super Mario Bros., 4.2 million views - play Short",
+           "onTap": {
+            "innertubeCommand": {
+             "reelWatchEndpoint": {
+              "videoId": "KUM2p2Weicg",
+              "thumbnail": {
+               "thumbnails": [
+                {
+                 "url": "https://i.ytimg.com/vi/KUM2p2Weicg/frame0.jpg",
+                 "width": 1080,
+                 "height": 1920
+                }
+               ],
+               "isOriginalAspectRatio": true
+              },
+              "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+              "sequenceParams": "CgtLVU0ycDJXZWljZyqaAQoNCgtYNGRHdHBVRDNnQQoNCgtLVU0ycDJXZWljZwoNCgtxbjVsV08zOUNxTQoNCgszSUpmelZNZWk3MAoNCgt1dzNUejNrenktQQoNCgtMZXZZRHFNMk5ncwoNCgt6SENES3JVQ3UzUQoNCgtUOXI2a2pWQlRvawoNCgtxc3dTQkpxbV9zMAoNCgt4by1URTdsOHAtbxABGB5QGWgB4gEnCgtkUXc0dzlXZ1hjURIYVUN1QVhGa2dzdzFMN3hhQ2ZuZDVKSk93",
+              "ustreamerConfig": "CAw=",
+              "nofollow": true
+             }
+            }
+           },
+           "menuOnTap": {
+            "innertubeCommand": {
+             "showSheetCommand": {
+              "panelLoadingStrategy": {
+               "inlineContent": {
+                "sheetViewModel": {
+                 "content": {
+                  "listViewModel": {
+                   "listItems": [
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Add to queue"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "ADD_TO_QUEUE_TAIL"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    },
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Send feedback"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "FEEDBACK"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           "indexInCollection": 1,
+           "menuOnTapA11yLabel": "More actions",
+           "overlayMetadata": {
+            "primaryText": {
+             "content": "Rick Roll, but in Super Mario Bros."
+            },
+            "secondRow": {
+             "metadataParts": [
+              {
+               "text": {
+                "content": "4.2M views"
+               }
+              }
+             ]
+            }
+           },
+           "thumbnailViewModel": {
+            "thumbnailViewModel": {
+             "image": {
+              "sources": [
+               {
+                "url": "https://i.ytimg.com/vi/KUM2p2Weicg/hq720.jpg",
+                "width": 405,
+                "height": 720
+               }
+              ]
+             }
+            }
+           },
+           "stackedFrameData": {},
+           "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+          }
+         },
+         {
+          "shortsLockupViewModel": {
+           "entityId": "shorts-shelf-item-qn5lWO39CqM",
+           "accessibilityText": "YOUR MONTH, YOUR MEME, 6.7 million views - play Short",
+           "onTap": {
+            "innertubeCommand": {
+             "reelWatchEndpoint": {
+              "videoId": "qn5lWO39CqM",
+              "thumbnail": {
+               "thumbnails": [
+                {
+                 "url": "https://i.ytimg.com/vi/qn5lWO39CqM/frame0.jpg",
+                 "width": 1080,
+                 "height": 1920
+                }
+               ],
+               "isOriginalAspectRatio": true
+              },
+              "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+              "sequenceParams": "CgtxbjVsV08zOUNxTSqaAQoNCgtYNGRHdHBVRDNnQQoNCgtLVU0ycDJXZWljZwoNCgtxbjVsV08zOUNxTQoNCgszSUpmelZNZWk3MAoNCgt1dzNUejNrenktQQoNCgtMZXZZRHFNMk5ncwoNCgt6SENES3JVQ3UzUQoNCgtUOXI2a2pWQlRvawoNCgtxc3dTQkpxbV9zMAoNCgt4by1URTdsOHAtbxACGB5QGWgB4gEnCgtkUXc0dzlXZ1hjURIYVUN1QVhGa2dzdzFMN3hhQ2ZuZDVKSk93",
+              "ustreamerConfig": "CAw=",
+              "nofollow": true
+             }
+            }
+           },
+           "menuOnTap": {
+            "innertubeCommand": {
+             "showSheetCommand": {
+              "panelLoadingStrategy": {
+               "inlineContent": {
+                "sheetViewModel": {
+                 "content": {
+                  "listViewModel": {
+                   "listItems": [
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Add to queue"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "ADD_TO_QUEUE_TAIL"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    },
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Send feedback"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "FEEDBACK"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           "indexInCollection": 2,
+           "menuOnTapA11yLabel": "More actions",
+           "overlayMetadata": {
+            "primaryText": {
+             "content": "YOUR MONTH, YOUR MEME"
+            },
+            "secondRow": {
+             "metadataParts": [
+              {
+               "text": {
+                "content": "6.7M views"
+               }
+              }
+             ]
+            }
+           },
+           "thumbnailViewModel": {
+            "thumbnailViewModel": {
+             "image": {
+              "sources": [
+               {
+                "url": "https://i.ytimg.com/vi/qn5lWO39CqM/hq720.jpg",
+                "width": 405,
+                "height": 720
+               }
+              ]
+             }
+            }
+           },
+           "stackedFrameData": {},
+           "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+          }
+         },
+         {
+          "shortsLockupViewModel": {
+           "entityId": "shorts-shelf-item-3IJfzVMei70",
+           "accessibilityText": "Pink Super Knuckles is Finally Here 🎉, 801 thousand views - play Short",
+           "onTap": {
+            "innertubeCommand": {
+             "reelWatchEndpoint": {
+              "videoId": "3IJfzVMei70",
+              "thumbnail": {
+               "thumbnails": [
+                {
+                 "url": "https://i.ytimg.com/vi/3IJfzVMei70/frame0.jpg",
+                 "width": 1080,
+                 "height": 1920
+                }
+               ],
+               "isOriginalAspectRatio": true
+              },
+              "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+              "sequenceParams": "CgszSUpmelZNZWk3MCqaAQoNCgtYNGRHdHBVRDNnQQoNCgtLVU0ycDJXZWljZwoNCgtxbjVsV08zOUNxTQoNCgszSUpmelZNZWk3MAoNCgt1dzNUejNrenktQQoNCgtMZXZZRHFNMk5ncwoNCgt6SENES3JVQ3UzUQoNCgtUOXI2a2pWQlRvawoNCgtxc3dTQkpxbV9zMAoNCgt4by1URTdsOHAtbxADGB5QGWgB4gEnCgtkUXc0dzlXZ1hjURIYVUN1QVhGa2dzdzFMN3hhQ2ZuZDVKSk93",
+              "ustreamerConfig": "CAw=",
+              "nofollow": true
+             }
+            }
+           },
+           "menuOnTap": {
+            "innertubeCommand": {
+             "showSheetCommand": {
+              "panelLoadingStrategy": {
+               "inlineContent": {
+                "sheetViewModel": {
+                 "content": {
+                  "listViewModel": {
+                   "listItems": [
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Add to queue"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "ADD_TO_QUEUE_TAIL"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    },
+                    {
+                     "listItemViewModel": {
+                      "title": {
+                       "content": "Send feedback"
+                      },
+                      "leadingImage": {
+                       "sources": [
+                        {
+                         "clientResource": {
+                          "imageName": "FEEDBACK"
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           "indexInCollection": 3,
+           "menuOnTapA11yLabel": "More actions",
+           "overlayMetadata": {
+            "primaryText": {
+             "content": "Pink Super Knuckles is Finally Here 🎉"
+            },
+            "secondRow": {
+             "metadataParts": [
+              {
+               "text": {
+                "content": "801K views"
+               }
+              }
+             ]
+            }
+           },
+           "thumbnailViewModel": {
+            "thumbnailViewModel": {
+             "image": {
+              "sources": [
+               {
+                "url": "https://i.ytimg.com/vi/3IJfzVMei70/oardefault.jpg",
+                "width": 405,
+                "height": 720
+               },
+               {
+                "url": "https://i.ytimg.com/vi/3IJfzVMei70/oardefault.jpg",
+                "width": 405,
+                "height": 608
+               }
+              ]
+             }
+            }
+           },
+           "stackedFrameData": {},
+           "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "lockupViewModel": {
+        "contentImage": {
+         "thumbnailViewModel": {
+          "image": {
+           "sources": [
+            {
+             "url": "https://i.ytimg.com/vi/h_D3VFfhvs4/hqdefault.jpg",
+             "width": 168,
+             "height": 94
+            },
+            {
+             "url": "https://i.ytimg.com/vi/h_D3VFfhvs4/hqdefault.jpg",
+             "width": 336,
+             "height": 188
+            }
+           ]
+          },
+          "overlays": [
+           {
+            "thumbnailBottomOverlayViewModel": {
+             "badges": [
+              {
+               "thumbnailBadgeViewModel": {
+                "icon": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "MUSIC"
+                   }
+                  }
+                 ]
+                },
+                "text": "9:26",
+                "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                "animationActivationTargetId": "h_D3VFfhvs4",
+                "animatedText": "Now playing",
+                "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+                "inlinePlaybackBadgeData": {
+                 "replicateAsTimestamp": true
+                }
+               }
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        "metadata": {
+         "lockupMetadataViewModel": {
+          "title": {
+           "content": "Michael Jackson - Smooth Criminal (Official Video)"
+          },
+          "image": {
+           "decoratedAvatarViewModel": {
+            "avatar": {
+             "avatarViewModel": {
+              "image": {
+               "sources": [
+                {
+                 "url": "https://yt3.ggpht.com/nvt02XjPB-lklNBuV8rI9BQOgD1l7geYdJBzTkgoFJTgdK_Fzv_eaoQ9jV4Vb9DWFks0QFzeog=s88-c-k-c0x00ffffff-no-rj",
+                 "width": 68,
+                 "height": 68
+                }
+               ]
+              },
+              "avatarImageSize": "AVATAR_SIZE_M"
+             }
+            },
+            "a11yLabel": "Go to channel Michael Jackson"
+           }
+          },
+          "metadata": {
+           "contentMetadataViewModel": {
+            "metadataRows": [
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "Michael Jackson"
+                }
+               }
+              ]
+             },
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "1.4B"
+                },
+                "accessibilityLabel": "1.4 billion views",
+                "leadingIcon": {
+                 "name": "PLAY_ARROW_OUTLINED",
+                 "height": 12,
+                 "width": 12,
+                 "marginEndToken": {
+                  "spacing": 2
+                 }
+                }
+               },
+               {
+                "text": {
+                 "content": "16y ago"
+                },
+                "accessibilityLabel": "16 years ago"
+               }
+              ]
+             }
+            ],
+            "delimiter": " "
+           }
+          }
+         }
+        },
+        "contentId": "h_D3VFfhvs4",
+        "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+       }
+      },
+      {
+       "lockupViewModel": {
+        "contentImage": {
+         "thumbnailViewModel": {
+          "image": {
+           "sources": [
+            {
+             "url": "https://i.ytimg.com/vi/eNvUS-6PTbs/hqdefault.jpg",
+             "width": 168,
+             "height": 94
+            },
+            {
+             "url": "https://i.ytimg.com/vi/eNvUS-6PTbs/hqdefault.jpg",
+             "width": 336,
+             "height": 188
+            }
+           ]
+          },
+          "overlays": [
+           {
+            "thumbnailBottomOverlayViewModel": {
+             "badges": [
+              {
+               "thumbnailBadgeViewModel": {
+                "icon": {
+                 "sources": [
+                  {
+                   "clientResource": {
+                    "imageName": "MUSIC"
+                   }
+                  }
+                 ]
+                },
+                "text": "3:18",
+                "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                "animationActivationTargetId": "eNvUS-6PTbs",
+                "animatedText": "Now playing",
+                "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+                "inlinePlaybackBadgeData": {
+                 "replicateAsTimestamp": true
+                }
+               }
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        "metadata": {
+         "lockupMetadataViewModel": {
+          "title": {
+           "content": "Modern Talking - Cheri Cheri Lady (Official Video)"
+          },
+          "image": {
+           "decoratedAvatarViewModel": {
+            "avatar": {
+             "avatarViewModel": {
+              "image": {
+               "sources": [
+                {
+                 "url": "https://yt3.ggpht.com/ytc/AIdro_misz_G5aNpWrTn05Crc1GfrJPYFuUhI6Y6lzBbN3CVNzw=s88-c-k-c0x00ffffff-no-rj",
+                 "width": 68,
+                 "height": 68
+                }
+               ]
+              },
+              "avatarImageSize": "AVATAR_SIZE_M"
+             }
+            },
+            "a11yLabel": "Go to channel Modern Talking Offiziell"
+           }
+          },
+          "metadata": {
+           "contentMetadataViewModel": {
+            "metadataRows": [
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "Modern Talking Offiziell"
+                }
+               }
+              ]
+             },
+             {
+              "metadataParts": [
+               {
+                "text": {
+                 "content": "1B"
+                },
+                "accessibilityLabel": "1 billion views",
+                "leadingIcon": {
+                 "name": "PLAY_ARROW_OUTLINED",
+                 "height": 12,
+                 "width": 12,
+                 "marginEndToken": {
+                  "spacing": 2
+                 }
+                }
+               },
+               {
+                "text": {
+                 "content": "17y ago"
+                },
+                "accessibilityLabel": "17 years ago"
+               }
+              ]
+             }
+            ],
+            "delimiter": " "
+           }
+          }
+         }
+        },
+        "contentId": "eNvUS-6PTbs",
+        "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+       }
+      },
+      {
+       "continuationItemRenderer": {
+        "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+        "continuationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN1",
+          "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+         }
+        },
+        "button": {
+         "buttonRenderer": {
+          "style": "STYLE_SUGGESTIVE",
+          "size": "SIZE_DEFAULT",
+          "isDisabled": false,
+          "text": {
+           "runs": [
+            {
+             "text": "Show more"
+            }
+           ]
+          },
+          "command": {
+           "continuationCommand": {
+            "token": "TOKEN2",
+            "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+           }
+          }
+         }
+        }
+       }
+      }
+     ],
+     "targetId": "watch-next-feed"
+    }
+   },
+   "autoplay": {
+    "autoplay": {
+     "sets": [
+      {
+       "mode": "NORMAL",
+       "autoplayVideo": {
+        "watchEndpoint": {
+         "videoId": "Lrle0x_DHBM",
+         "watchEndpointSupportedPrefetchConfig": {
+          "prefetchHintConfig": {
+           "prefetchPriority": 0,
+           "countdownUiRelativeSecondsPrefetchCondition": -3
+          }
+         }
+        }
+       }
+      }
+     ],
+     "countDownSecs": 5
+    }
+   }
+  }
+ },
+ "currentVideoEndpoint": {
+  "watchEndpoint": {
+   "videoId": "dQw4w9WgXcQ"
+  }
+ },
+ "onResponseReceivedEndpoints": [
+  {
+   "loadMarkersCommand": {
+    "visibleOnLoadKeys": [
+     "EgpIRUFUU0VFS0VSIJICKAE%3D"
+    ],
+    "entityKeys": [
+     "EgpIRUFUU0VFS0VSIJICKAE%3D"
+    ]
+   }
+  }
+ ],
+ "cards": {
+  "cardCollectionRenderer": {
+   "cards": [
+    {
+     "cardRenderer": {
+      "teaser": {
+       "simpleCardTeaserRenderer": {
+        "message": {
+         "simpleText": "Rick Astley-Are We There Yet?"
+        },
+        "onTapCommand": {
+         "showEngagementPanelEndpoint": {
+          "panelIdentifier": "engagement-panel-structured-description",
+          "forcePortrait": false,
+          "engagementPanelExtras": {
+           "sectionListEngagementPanelExtras": {
+            "scrollToItemSectionIdentifier": "infocards-item-section",
+            "scrollToItemSectionOffsetDistance": 88
+           }
+          }
+         }
+        },
+        "channelAvatar": {
+         "thumbnails": [
+          {
+           "url": "https://yt3.ggpht.com/Od7ZmAf1AgokI-aygRM5iE01svBlRo-FKTWycN8WQVX5IM4fZ-TUTbB8q7vEXI9tEP9l2NdOeuE=s48-c-k-c0x00ffffff-no-rj",
+           "width": 48,
+           "height": 48
+          }
+         ]
+        }
+       }
+      },
+      "cueRanges": [
+       {
+        "startCardActiveMs": "1",
+        "endCardActiveMs": "0",
+        "teaserDurationMs": "6000"
+       }
+      ]
+     }
+    }
+   ],
+   "headerText": {
+    "simpleText": "More from Rick Astley"
+   },
+   "onIconTapCommand": {
+    "showEngagementPanelEndpoint": {
+     "panelIdentifier": "engagement-panel-structured-description",
+     "forcePortrait": false,
+     "engagementPanelExtras": {
+      "sectionListEngagementPanelExtras": {
+       "scrollToItemSectionIdentifier": "infocards-item-section"
+      }
+     }
+    }
+   }
+  }
+ },
+ "pageVisualEffects": [
+  {
+   "cinematicContainerRenderer": {
+    "gradientColorConfig": [
+     {
+      "darkThemeColor": 2566914048,
+      "startLocation": 0
+     },
+     {
+      "darkThemeColor": 2130706432
+     },
+     {
+      "darkThemeColor": 4278190080,
+      "startLocation": 1
+     }
+    ],
+    "presentationStyle": "CINEMATIC_CONTAINER_PRESENTATION_STYLE_DYNAMIC_BLURRED",
+    "config": {
+     "lightThemeBackgroundColor": 4278190080,
+     "darkThemeBackgroundColor": 4278190080,
+     "animationConfig": {
+      "minImageUpdateIntervalMs": 5000,
+      "crossfadeDurationMs": 5000,
+      "crossfadeStartOffset": 1,
+      "maxFrameRate": 30
+     },
+     "colorSourceSizeMultiplier": 2.5,
+     "applyClientImageBlur": true,
+     "bottomColorSourceHeightMultiplier": 0.67,
+     "maxBottomColorSourceHeight": 260,
+     "colorSourceWidthMultiplier": 1.5,
+     "colorSourceHeightMultiplier": 2,
+     "blurStrength": 5,
+     "watchFullscreenConfig": {
+      "colorSourceWidthMultiplier": 2,
+      "colorSourceHeightMultiplier": 2,
+      "scrimWidthMultiplier": 2.5,
+      "scrimHeightMultiplier": 2.5,
+      "flatScrimColor": 2566914048
+     },
+     "enableInLightTheme": true
+    }
+   }
+  }
+ ],
+ "frameworkUpdates": {
+  "entityBatchUpdate": {
+   "mutations": []
+  }
+ }
+}

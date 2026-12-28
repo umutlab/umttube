@@ -1,7 +1,8 @@
+// Your Apple team id, only needed to sign the app in Xcode
 TEAM_ID=
 
-PRODUCT_NAME=NewPipe
-PRODUCT_BUNDLE_IDENTIFIER=net.newpipe.app.NewPipe$(TEAM_ID)
+PRODUCT_NAME=umttube
+PRODUCT_BUNDLE_IDENTIFIER=com.umttube.app
 
 CURRENT_PROJECT_VERSION=1
-MARKETING_VERSION=1.0
+MARKETING_VERSION=1.0.0

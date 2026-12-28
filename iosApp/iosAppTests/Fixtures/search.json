@@ -1,0 +1,1098 @@
+{
+ "estimatedResults": "11314357",
+ "contents": {
+  "twoColumnSearchResultsRenderer": {
+   "primaryContents": {
+    "sectionListRenderer": {
+     "contents": [
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "videoRenderer": {
+           "videoId": "rFZHOHl-L8A",
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "https://i.ytimg.com/vi/rFZHOHl-L8A/hq720.jpg",
+              "width": 360,
+              "height": 202
+             },
+             {
+              "url": "https://i.ytimg.com/vi/rFZHOHl-L8A/hq720.jpg",
+              "width": 720,
+              "height": 404
+             }
+            ]
+           },
+           "title": {
+            "runs": [
+             {
+              "text": "lofi hip hop radio 📚 beats to relax/study to"
+             }
+            ]
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "viewCountText": {
+            "runs": [
+             {
+              "text": "11,036"
+             },
+             {
+              "text": " watching"
+             }
+            ]
+           },
+           "navigationEndpoint": {
+            "watchEndpoint": {
+             "videoId": "rFZHOHl-L8A"
+            }
+           },
+           "badges": [
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "LIVE"
+              },
+              "style": "BADGE_STYLE_TYPE_LIVE_NOW",
+              "label": "LIVE"
+             }
+            },
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "OUTLINE_BAG"
+              },
+              "style": "BADGE_STYLE_TYPE_SIMPLE",
+              "label": "28 products"
+             }
+            }
+           ],
+           "ownerBadges": [
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "AUDIO_BADGE"
+              },
+              "style": "BADGE_STYLE_TYPE_VERIFIED_ARTIST"
+             }
+            }
+           ],
+           "ownerText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "showActionMenu": false,
+           "shortViewCountText": {
+            "runs": [
+             {
+              "text": "11K"
+             },
+             {
+              "text": " watching"
+             }
+            ]
+           },
+           "channelThumbnailSupportedRenderers": {
+            "channelThumbnailWithLinkRenderer": {
+             "thumbnail": {
+              "thumbnails": [
+               {
+                "url": "https://yt3.ggpht.com/REcZL_LGu0DaDaC-G7VIbN0uE_5l-i_dw6ZvOETRnY3pRhUmfkOq6C1MLephPZkV4VSzQAhEi_4=s88-c-k-c0x00ffffff-no-rj",
+                "width": 68,
+                "height": 68
+               }
+              ]
+             },
+             "navigationEndpoint": {
+              "browseEndpoint": {
+               "browseId": "UCSJ4gkVC6NrvII8umztf0Ow"
+              }
+             }
+            }
+           },
+           "thumbnailOverlays": [
+            {
+             "thumbnailOverlayToggleButtonRenderer": {
+              "isToggled": false,
+              "untoggledIcon": {
+               "iconType": "WATCH_LATER"
+              },
+              "toggledIcon": {
+               "iconType": "CHECK"
+              },
+              "untoggledTooltip": "Watch later",
+              "toggledTooltip": "Added",
+              "untoggledServiceEndpoint": {
+               "playlistEditEndpoint": {
+                "playlistId": "WL"
+               }
+              },
+              "toggledServiceEndpoint": {
+               "playlistEditEndpoint": {
+                "playlistId": "WL"
+               }
+              },
+              "untoggledAccessibility": {},
+              "toggledAccessibility": {}
+             }
+            },
+            {
+             "thumbnailOverlayToggleButtonRenderer": {
+              "untoggledIcon": {
+               "iconType": "ADD_TO_QUEUE_TAIL"
+              },
+              "toggledIcon": {
+               "iconType": "PLAYLIST_ADD_CHECK"
+              },
+              "untoggledTooltip": "Add to queue",
+              "toggledTooltip": "Added",
+              "untoggledServiceEndpoint": {
+               "signalServiceEndpoint": {
+                "signal": "CLIENT_SIGNAL"
+               }
+              },
+              "untoggledAccessibility": {},
+              "toggledAccessibility": {}
+             }
+            },
+            {
+             "thumbnailOverlayNowPlayingRenderer": {
+              "text": {
+               "runs": [
+                {
+                 "text": "Now playing"
+                }
+               ]
+              }
+             }
+            },
+            {
+             "thumbnailOverlayLoadingPreviewRenderer": {
+              "text": {
+               "runs": [
+                {
+                 "text": "Keep hovering to play"
+                }
+               ]
+              }
+             }
+            }
+           ],
+           "searchVideoResultEntityKey": "EgtyRlpIT0hsLUw4QSDnAigB",
+           "avatar": {
+            "decoratedAvatarViewModel": {
+             "avatar": {
+              "avatarViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://yt3.ggpht.com/REcZL_LGu0DaDaC-G7VIbN0uE_5l-i_dw6ZvOETRnY3pRhUmfkOq6C1MLephPZkV4VSzQAhEi_4=s88-c-k-c0x00ffffff-no-rj",
+                  "width": 68,
+                  "height": 68
+                 }
+                ]
+               },
+               "avatarImageSize": "AVATAR_SIZE_M"
+              }
+             },
+             "a11yLabel": "Go to channel Lofi Girl"
+            }
+           }
+          }
+         },
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/rFZHOHl-L8A/hqdefault.jpg",
+                  "width": 480,
+                  "height": 270
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "MIX"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "Mix",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 3355443,
+                      "darkTheme": 3355443
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 4144959,
+                "darkTheme": 4144959
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 10066329,
+              "darkTheme": 9211020
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "Mix - lofi hip hop radio 📚 beats to relax/study to"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Lofi Hip Hop, Fire Sounds, Gajendra Verma, and more"
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist"
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "lofi hip hop radio 📚 beats to relax/study to · 0:00",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 55,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "rFZHOHl-L8A",
+                         "playlistId": "RDrFZHOHl-L8A"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Blissful Dreams 💤 [sleep lofi] · 59:16",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 42,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "ldDtjQkLsss",
+                         "playlistId": "RDrFZHOHl-L8A"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Lofi Hip Hop, Fire Sounds, Gajendra Verma, and more"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "RDrFZHOHl-L8A",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST"
+          }
+         },
+         {
+          "lockupViewModel": {
+           "contentImage": {
+            "collectionThumbnailViewModel": {
+             "primaryThumbnail": {
+              "thumbnailViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://i.ytimg.com/vi/R8om0QifqII/hqdefault.jpg",
+                  "width": 480,
+                  "height": 270
+                 }
+                ]
+               },
+               "overlays": [
+                {
+                 "thumbnailOverlayBadgeViewModel": {
+                  "thumbnailBadges": [
+                   {
+                    "thumbnailBadgeViewModel": {
+                     "icon": {
+                      "sources": [
+                       {
+                        "clientResource": {
+                         "imageName": "MIX"
+                        }
+                       }
+                      ]
+                     },
+                     "text": "Mix",
+                     "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                     "backgroundColor": {
+                      "lightTheme": 3355443,
+                      "darkTheme": 3355443
+                     }
+                    }
+                   }
+                  ],
+                  "position": "THUMBNAIL_OVERLAY_BADGE_POSITION_BOTTOM_END"
+                 }
+                },
+                {
+                 "thumbnailHoverOverlayViewModel": {
+                  "icon": {
+                   "sources": [
+                    {
+                     "clientResource": {
+                      "imageName": "PLAY_ALL"
+                     }
+                    }
+                   ]
+                  },
+                  "text": {
+                   "content": "Play all"
+                  },
+                  "style": "THUMBNAIL_HOVER_OVERLAY_STYLE_COVER"
+                 }
+                }
+               ],
+               "backgroundColor": {
+                "lightTheme": 4144959,
+                "darkTheme": 4144959
+               }
+              }
+             },
+             "stackColor": {
+              "lightTheme": 10066329,
+              "darkTheme": 9211020
+             }
+            }
+           },
+           "metadata": {
+            "lockupMetadataViewModel": {
+             "title": {
+              "content": "Mix • Lofi hip hop"
+             },
+             "metadata": {
+              "contentMetadataViewModel": {
+               "metadataRows": [
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Академия глубокой релаксации, Kudasaibeats, RŮDE, and more"
+                   }
+                  },
+                  {
+                   "text": {
+                    "content": "Playlist"
+                   }
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_BYLINE"
+                 }
+                },
+                {
+                 "isSpacerRow": true
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "kudasai - when i see you · 3:30",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 32,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "R8om0QifqII",
+                         "playlistId": "RDATfmbG9maSBoaXAgaG9w"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "RŮDE - Eternal Youth · 3:26",
+                    "commandRuns": [
+                     {
+                      "startIndex": 0,
+                      "length": 29,
+                      "onTap": {
+                       "innertubeCommand": {
+                        "watchEndpoint": {
+                         "videoId": "W6hasdx4a1I",
+                         "playlistId": "RDATfmbG9maSBoaXAgaG9w"
+                        }
+                       }
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 ]
+                },
+                {
+                 "metadataParts": [
+                  {
+                   "text": {
+                    "content": "Академия глубокой релаксации, Kudasaibeats, RŮDE, and more"
+                   },
+                   "maxLines": 2
+                  }
+                 ],
+                 "lockupContentMetadataRowExtension": {
+                  "contentType": "METADATA_ROW_CONTENT_TYPE_DESCRIPTION"
+                 }
+                }
+               ],
+               "delimiter": " • "
+              }
+             }
+            }
+           },
+           "contentId": "RDATfmbG9maSBoaXAgaG9w",
+           "contentType": "LOCKUP_CONTENT_TYPE_PLAYLIST",
+           "itemPlayback": {
+            "inlinePlayerData": {}
+           }
+          }
+         },
+         {
+          "videoRenderer": {
+           "videoId": "n61ULEU7CO0",
+           "thumbnail": {
+            "thumbnails": [
+             {
+              "url": "https://i.ytimg.com/vi/n61ULEU7CO0/hq720.jpg",
+              "width": 360,
+              "height": 202
+             },
+             {
+              "url": "https://i.ytimg.com/vi/n61ULEU7CO0/hq720.jpg",
+              "width": 720,
+              "height": 404
+             }
+            ]
+           },
+           "title": {
+            "runs": [
+             {
+              "text": "Best of lofi hip hop 2021 ✨ [beats to relax/study to]"
+             }
+            ]
+           },
+           "longBylineText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "publishedTimeText": {
+            "simpleText": "4 years ago"
+           },
+           "lengthText": {
+            "simpleText": "6:10:58"
+           },
+           "viewCountText": {
+            "simpleText": "59,499,902 views"
+           },
+           "navigationEndpoint": {
+            "watchEndpoint": {
+             "videoId": "n61ULEU7CO0",
+             "playlistId": "RDn61ULEU7CO0"
+            }
+           },
+           "badges": [
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "OUTLINE_BAG"
+              },
+              "style": "BADGE_STYLE_TYPE_SIMPLE",
+              "label": "1 product"
+             }
+            }
+           ],
+           "ownerBadges": [
+            {
+             "metadataBadgeRenderer": {
+              "icon": {
+               "iconType": "AUDIO_BADGE"
+              },
+              "style": "BADGE_STYLE_TYPE_VERIFIED_ARTIST"
+             }
+            }
+           ],
+           "ownerText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "shortBylineText": {
+            "runs": [
+             {
+              "text": "Lofi Girl",
+              "navigationEndpoint": {
+               "browseEndpoint": {
+                "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+                "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+               }
+              }
+             }
+            ]
+           },
+           "showActionMenu": false,
+           "shortViewCountText": {
+            "simpleText": "59M views"
+           },
+           "channelThumbnailSupportedRenderers": {
+            "channelThumbnailWithLinkRenderer": {
+             "thumbnail": {
+              "thumbnails": [
+               {
+                "url": "https://yt3.ggpht.com/REcZL_LGu0DaDaC-G7VIbN0uE_5l-i_dw6ZvOETRnY3pRhUmfkOq6C1MLephPZkV4VSzQAhEi_4=s88-c-k-c0x00ffffff-no-rj",
+                "width": 68,
+                "height": 68
+               }
+              ]
+             },
+             "navigationEndpoint": {
+              "browseEndpoint": {
+               "browseId": "UCSJ4gkVC6NrvII8umztf0Ow"
+              }
+             }
+            }
+           },
+           "thumbnailOverlays": [
+            {
+             "thumbnailOverlayResumePlaybackRenderer": {
+              "percentDurationWatched": 0,
+              "videoPlaybackPositionToggleEntityKey": "EgtuNjFVTEVVN0NPMCDpAigB"
+             }
+            },
+            {
+             "thumbnailOverlayTimeStatusRenderer": {
+              "text": {
+               "simpleText": "6:10:58"
+              },
+              "style": "DEFAULT",
+              "icon": {
+               "iconType": "MUSIC"
+              }
+             }
+            },
+            {
+             "thumbnailOverlayToggleButtonRenderer": {
+              "isToggled": false,
+              "untoggledIcon": {
+               "iconType": "WATCH_LATER"
+              },
+              "toggledIcon": {
+               "iconType": "CHECK"
+              },
+              "untoggledTooltip": "Watch later",
+              "toggledTooltip": "Added",
+              "untoggledServiceEndpoint": {
+               "playlistEditEndpoint": {
+                "playlistId": "WL"
+               }
+              },
+              "toggledServiceEndpoint": {
+               "playlistEditEndpoint": {
+                "playlistId": "WL"
+               }
+              },
+              "untoggledAccessibility": {},
+              "toggledAccessibility": {}
+             }
+            },
+            {
+             "thumbnailOverlayToggleButtonRenderer": {
+              "untoggledIcon": {
+               "iconType": "ADD_TO_QUEUE_TAIL"
+              },
+              "toggledIcon": {
+               "iconType": "PLAYLIST_ADD_CHECK"
+              },
+              "untoggledTooltip": "Add to queue",
+              "toggledTooltip": "Added",
+              "untoggledServiceEndpoint": {
+               "signalServiceEndpoint": {
+                "signal": "CLIENT_SIGNAL"
+               }
+              },
+              "untoggledAccessibility": {},
+              "toggledAccessibility": {}
+             }
+            }
+           ],
+           "searchVideoResultEntityKey": "EgtuNjFVTEVVN0NPMCDnAigB",
+           "avatar": {
+            "decoratedAvatarViewModel": {
+             "avatar": {
+              "avatarViewModel": {
+               "image": {
+                "sources": [
+                 {
+                  "url": "https://yt3.ggpht.com/REcZL_LGu0DaDaC-G7VIbN0uE_5l-i_dw6ZvOETRnY3pRhUmfkOq6C1MLephPZkV4VSzQAhEi_4=s88-c-k-c0x00ffffff-no-rj",
+                  "width": 68,
+                  "height": 68
+                 }
+                ]
+               },
+               "avatarImageSize": "AVATAR_SIZE_M"
+              }
+             },
+             "a11yLabel": "Go to channel Lofi Girl"
+            }
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "continuationItemRenderer": {
+        "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+        "continuationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN1",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        }
+       }
+      }
+     ],
+     "subMenu": {
+      "searchSubMenuRenderer": {}
+     },
+     "hideBottomSeparator": true,
+     "targetId": "search-feed"
+    }
+   }
+  }
+ },
+ "header": {
+  "searchHeaderRenderer": {
+   "chipBar": {
+    "chipCloudRenderer": {
+     "chips": [
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "All"
+        },
+        "isSelected": true,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Shorts"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN2",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Unwatched"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN3",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      },
+      {
+       "chipCloudChipRenderer": {
+        "style": {
+         "styleType": "STYLE_HOME_FILTER"
+        },
+        "text": {
+         "simpleText": "Videos"
+        },
+        "navigationEndpoint": {
+         "continuationCommand": {
+          "token": "TOKEN4",
+          "request": "CONTINUATION_REQUEST_TYPE_SEARCH"
+         }
+        },
+        "isSelected": false,
+        "location": "CHIP_LOCATION_SEARCH_RESULTS"
+       }
+      }
+     ],
+     "nextButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_RIGHT"
+       }
+      }
+     },
+     "previousButton": {
+      "buttonRenderer": {
+       "style": "STYLE_DEFAULT",
+       "size": "SIZE_DEFAULT",
+       "isDisabled": false,
+       "icon": {
+        "iconType": "CHEVRON_LEFT"
+       }
+      }
+     }
+    }
+   },
+   "searchFilterButton": {
+    "buttonRenderer": {
+     "style": "STYLE_TEXT",
+     "size": "SIZE_DEFAULT",
+     "isDisabled": false,
+     "text": {
+      "runs": [
+       {
+        "text": "Filters"
+       }
+      ]
+     },
+     "icon": {
+      "iconType": "TUNE"
+     },
+     "command": {
+      "openPopupAction": {
+       "popup": {
+        "searchFilterOptionsDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Search filters"
+           }
+          ]
+         },
+         "groups": [
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Type"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Videos"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Shorts"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Channels"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Playlists"
+               },
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Duration"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Under 3 minutes"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "3 - 20 minutes"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Over 20 minutes"
+               },
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Upload date"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Today"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This week"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This month"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "This year"
+               },
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          },
+          {
+           "searchFilterGroupRenderer": {
+            "title": {
+             "simpleText": "Features"
+            },
+            "filters": [
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Live"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "4K"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "HD"
+               },
+               "navigationEndpoint": {}
+              }
+             },
+             {
+              "searchFilterRenderer": {
+               "label": {
+                "simpleText": "Subtitles/CC"
+               },
+               "navigationEndpoint": {}
+              }
+             }
+            ]
+           }
+          }
+         ]
+        }
+       },
+       "popupType": "DIALOG"
+      }
+     },
+     "iconPosition": "BUTTON_ICON_POSITION_TYPE_RIGHT_OF_TEXT"
+    }
+   }
+  }
+ },
+ "targetId": "search-page"
+}
