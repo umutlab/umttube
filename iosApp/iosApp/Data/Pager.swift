@@ -19,6 +19,9 @@ final class Pager<Element: Identifiable & Sendable> where Element.ID: Sendable {
     /// - Parameter load: receives `nil` for the first page and the page's token afterwards
     init(_ load: @escaping (String?) async throws -> Page<Element>) { self.load = load }
 
+    // Swift before 6.4 crashes when optimizing this deinit: https://github.com/swiftlang/swift/issues/90385
+    @_optimize(none) deinit {}
+
     func loadFirst() async {
         if items.isEmpty, hasMore { await loadMore() }
     }
