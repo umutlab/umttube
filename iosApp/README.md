@@ -23,7 +23,7 @@ iPhone ve iPad için hesapsız, reklamsız YouTube istemcisi. Saf Swift ve Swift
 
 App Store'da değildir. İmzasız IPA'yı kendi Apple kimliğinizle imzalayıp yüklersiniz:
 
-1. GitHub'da [iOS iş akışının](https://github.com/umutlab/umttube/actions/workflows/ios.yml) son başarılı çalışmasını açın ve `umttube-unsigned-ipa` dosyasını indirip zip'ten çıkarın.
+1. [Sürümlerden](https://github.com/umutlab/umttube/releases) adı `ios-v` ile başlayan en yeni sürümün `.ipa` dosyasını indirin.
 2. [Sideloadly](https://sideloadly.io) veya [AltStore](https://altstore.io) ile telefona yükleyin.
 3. iPhone'da **Ayarlar > Gizlilik ve Güvenlik > Geliştirici Modu**'nu açın ve **Ayarlar > Genel > VPN ve Aygıt Yönetimi** altında kendi hesabınıza güvenin.
 
